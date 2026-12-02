@@ -136,7 +136,7 @@ export default function Requirements() {
           </p>
           <a
             href="https://paulocardoni.hotmart.host/automacao-claude-code-trafego"
-            className="inline-flex items-center justify-center px-4 sm:px-6 py-2 sm:py-3 bg-orange-500 hover:bg-orange-600 text-white font-semibold text-xs sm:text-sm rounded transition-all duration-300 hover:shadow-lg hover:shadow-orange-500/50"
+            className="inline-flex items-center justify-center px-4 sm:px-6 py-2 sm:py-3 bg-orange-700 hover:bg-orange-800 text-white font-semibold text-xs sm:text-sm rounded transition-all duration-300 hover:shadow-lg hover:shadow-orange-500/50"
           >
             Garantir Autonomia
             <span className="ml-1">→</span>

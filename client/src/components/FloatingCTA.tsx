@@ -25,7 +25,7 @@ export default function FloatingCTA() {
         <div className="bg-gray-950 border-t border-orange-500/40 px-4 py-3">
           <button
             onClick={handleClick}
-            className="w-full bg-orange-500 hover:bg-orange-600 active:scale-95 text-white font-bold text-sm py-3.5 rounded-lg flex items-center justify-center gap-2 transition-all duration-200"
+            className="w-full bg-orange-700 hover:bg-orange-800 active:scale-95 text-white font-bold text-sm py-3.5 rounded-lg flex items-center justify-center gap-2 transition-all duration-200"
           >
             <Mail className="h-4 w-4" />
             ENTRAR NA LISTA VIP DO VOLUME 2
@@ -40,7 +40,7 @@ export default function FloatingCTA() {
       <div className="hidden sm:block fixed bottom-6 right-6 z-50">
         <button
           onClick={handleClick}
-          className="bg-orange-500 hover:bg-orange-600 active:scale-95 text-white font-bold text-sm px-6 py-4 rounded-xl shadow-2xl flex items-center gap-2 transition-all duration-200"
+          className="bg-orange-700 hover:bg-orange-800 active:scale-95 text-white font-bold text-sm px-6 py-4 rounded-xl shadow-2xl flex items-center gap-2 transition-all duration-200"
         >
           <Mail className="h-4 w-4" />
           LISTA VIP — VOLUME 2

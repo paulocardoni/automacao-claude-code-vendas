@@ -62,12 +62,12 @@ export default function WhatYouWillLearn() {
         <div className="text-center">
           <button
             onClick={handleScroll}
-            className="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 active:scale-95 text-white font-bold text-sm sm:text-base px-8 py-4 rounded-lg transition-all duration-200"
+            className="inline-flex items-center gap-2 bg-orange-700 hover:bg-orange-800 active:scale-95 text-white font-bold text-sm sm:text-base px-8 py-4 rounded-lg transition-all duration-200"
           >
             <Mail className="h-4 w-4" />
             QUERO ENTRAR NA LISTA VIP
           </button>
-          <p className="text-xs text-gray-500 mt-2">Claude na Prática 2.0 em breve — seja avisado primeiro</p>
+          <p className="text-xs text-gray-300 mt-2">Claude na Prática 2.0 em breve — seja avisado primeiro</p>
         </div>
       </div>
     </section>
