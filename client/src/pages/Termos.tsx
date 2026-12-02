@@ -23,7 +23,7 @@ export default function Termos() {
       <h2>9. Alterações e foro</h2>
       <p>Podemos atualizar estes termos a qualquer momento. Fica eleito o foro da comarca do Rio de Janeiro/RJ para dirimir controvérsias, ressalvados os direitos do consumidor.</p>
       <h2>10. Contato</h2>
-      <p>Formação Agêntica — CNPJ 14.355.238/0001-44 — <a href="mailto:atendimento.claudetrafego@gmail.com">atendimento.claudetrafego@gmail.com</a>.</p>
+      <p>Formação Agêntica — CNPJ 14.355.238/0001-44 — <a href="mailto:contato@formacaoagentica.com.br">contato@formacaoagentica.com.br</a>.</p>
     </LegalPage>
   );
 }

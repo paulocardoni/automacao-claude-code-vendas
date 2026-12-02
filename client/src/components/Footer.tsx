@@ -37,7 +37,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="mailto:atendimento.claudetrafego@gmail.com" className="text-gray-400 hover:text-orange-400 transition-colors">
+                <a href="mailto:contato@formacaoagentica.com.br" className="text-gray-400 hover:text-orange-400 transition-colors">
                   Contato
                 </a>
               </li>

@@ -24,11 +24,11 @@ export default function Privacidade() {
       <h2>6. Armazenamento e segurança</h2>
       <p>Mantemos seus dados pelo tempo necessário para as finalidades acima e adotamos medidas razoáveis de segurança. Nenhum sistema é totalmente imune a falhas, mas trabalhamos para reduzir riscos.</p>
       <h2>7. Seus direitos</h2>
-      <p>Você pode solicitar confirmação de tratamento, acesso, correção, anonimização, portabilidade, informação sobre compartilhamento, revogação do consentimento e exclusão dos seus dados. Para sair da lista de espera ou exercer qualquer direito, escreva para <a href="mailto:atendimento.claudetrafego@gmail.com">atendimento.claudetrafego@gmail.com</a>.</p>
+      <p>Você pode solicitar confirmação de tratamento, acesso, correção, anonimização, portabilidade, informação sobre compartilhamento, revogação do consentimento e exclusão dos seus dados. Para sair da lista de espera ou exercer qualquer direito, escreva para <a href="mailto:contato@formacaoagentica.com.br">contato@formacaoagentica.com.br</a>.</p>
       <h2>8. Alterações</h2>
       <p>Podemos atualizar esta política. A data da última atualização fica sempre no topo desta página.</p>
       <h2>9. Contato</h2>
-      <p>Formação Agêntica — CNPJ 14.355.238/0001-44 — <a href="mailto:atendimento.claudetrafego@gmail.com">atendimento.claudetrafego@gmail.com</a>.</p>
+      <p>Formação Agêntica — CNPJ 14.355.238/0001-44 — <a href="mailto:contato@formacaoagentica.com.br">contato@formacaoagentica.com.br</a>.</p>
     </LegalPage>
   );
 }

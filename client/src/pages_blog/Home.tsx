@@ -97,7 +97,7 @@ export default function Home() {
           <nav className="hidden md:flex gap-6 md:gap-8">
             <a href="/blog" className="text-foreground hover:text-accent transition-colors text-sm">Blog</a>
             <a href="https://formacaoagentica.com.br/" target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-accent transition-colors text-sm">Curso</a>
-            <a href="mailto:atendimento.claudetrafego@gmail.com" className="text-foreground hover:text-accent transition-colors text-sm">Contato</a>
+            <a href="mailto:contato@formacaoagentica.com.br" className="text-foreground hover:text-accent transition-colors text-sm">Contato</a>
           </nav>
         </div>
       </header>
@@ -310,8 +310,8 @@ export default function Home() {
             <div>
               <h4 className="font-bold mb-3 sm:mb-4 text-sm sm:text-base">Contato</h4>
               <p className="text-muted-foreground text-xs sm:text-sm">
-                <a href="mailto:atendimento.claudetrafego@gmail.com" className="hover:text-accent transition-colors">
-                  atendimento.claudetrafego@gmail.com
+                <a href="mailto:contato@formacaoagentica.com.br" className="hover:text-accent transition-colors">
+                  contato@formacaoagentica.com.br
                 </a>
               </p>
             </div>
