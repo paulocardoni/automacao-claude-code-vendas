@@ -69,7 +69,7 @@ export default function Footer() {
               </a>
             ))}
           </div>
-          <p className="text-gray-500 text-sm text-center">
+          <p className="text-gray-400 text-sm text-center">
             Copyright © {currentYear} Formação Agêntica. Todos os direitos reservados.
           </p>
         </div>
