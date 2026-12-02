@@ -14,12 +14,14 @@
       w.fbq('init','1638140860566340');
       w.fbq('track','PageView');
       w.fbq('track','ViewContent',{content_name:'Claude na Pratica 2.0 - Lista VIP',content_category:'Curso Online',currency:'BRL'});
+      w.clarity=w.clarity||function(){(w.clarity.q=w.clarity.q||[]).push(arguments)};
       var done=false;
       function add(src,async){var t=d.createElement('script');t.async=true;t.src=src;d.head.appendChild(t);}
       function load(){
         if(done)return;done=true;
         add('https://connect.facebook.net/en_US/fbevents.js');
         add('https://www.googletagmanager.com/gtag/js?id=G-0G18SMY3WY');
+        add('https://www.clarity.ms/tag/zmuiwxgvi7');
         ['scroll','click','touchstart','keydown','mousemove'].forEach(function(e){w.removeEventListener(e,load);});
       }
       ['scroll','click','touchstart','keydown','mousemove'].forEach(function(e){w.addEventListener(e,load,{passive:true,once:true});});
