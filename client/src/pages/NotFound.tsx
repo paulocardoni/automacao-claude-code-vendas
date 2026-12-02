@@ -1,49 +1,51 @@
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { AlertCircle, Home } from "lucide-react";
-import { useLocation } from "wouter";
+import { useEffect } from "react";
+import { Home, BookOpen, Instagram, Youtube, Music, Twitter } from "lucide-react";
+
+const redes = [
+  { href: "https://www.instagram.com/formacaoagentica/", label: "Instagram", Icon: Instagram },
+  { href: "https://www.tiktok.com/@claudecodegtt", label: "TikTok", Icon: Music },
+  { href: "https://www.youtube.com/channel/UCKPUGondlCX33htFTAP-vrw", label: "YouTube", Icon: Youtube },
+  { href: "https://x.com/IA_para_GDT", label: "X", Icon: Twitter },
+];
 
 export default function NotFound() {
-  const [, setLocation] = useLocation();
-
-  const handleGoHome = () => {
-    setLocation("/");
-  };
+  useEffect(() => {
+    document.title = "Página não encontrada | Formação Agêntica";
+  }, []);
 
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gradient-to-br from-slate-50 to-slate-100">
-      <Card className="w-full max-w-lg mx-4 shadow-lg border-0 bg-white/80 backdrop-blur-sm">
-        <CardContent className="pt-8 pb-8 text-center">
-          <div className="flex justify-center mb-6">
-            <div className="relative">
-              <div className="absolute inset-0 bg-red-100 rounded-full animate-pulse" />
-              <AlertCircle className="relative h-16 w-16 text-red-500" />
-            </div>
-          </div>
+    <div className="min-h-screen bg-background text-foreground flex items-center justify-center px-4">
+      <div className="max-w-xl w-full text-center">
+        <p className="text-orange-400 font-bold text-6xl sm:text-7xl mb-2" style={{ fontFamily: "'Poppins', sans-serif" }}>404</p>
+        <h1 className="text-2xl sm:text-3xl font-bold mb-3" style={{ fontFamily: "'Poppins', sans-serif" }}>
+          Essa página saiu do ar (ou nunca existiu)
+        </h1>
+        <p className="text-gray-400 mb-8">
+          Pode ser um link antigo ou um endereço digitado errado. Se o site estiver instável, volte daqui a pouco — e acompanhe as novidades pelas redes.
+        </p>
 
-          <h1 className="text-4xl font-bold text-slate-900 mb-2">404</h1>
+        <div className="flex flex-col sm:flex-row gap-3 justify-center mb-8">
+          <a href="/" className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-orange-500 hover:bg-orange-600 text-white font-semibold">
+            <Home size={18} /> Voltar para a home
+          </a>
+          <a href="/blog" className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-orange-500/40 text-orange-400 hover:bg-orange-500/10 font-semibold">
+            <BookOpen size={18} /> Ler o blog
+          </a>
+        </div>
 
-          <h2 className="text-xl font-semibold text-slate-700 mb-4">
-            Page Not Found
-          </h2>
+        <a href="/#lista-vip" className="block mb-8 text-sm text-gray-300 underline hover:text-orange-400">
+          Quer ser avisado do Claude na Prática 2.0? Entre na lista VIP
+        </a>
 
-          <p className="text-slate-600 mb-8 leading-relaxed">
-            Sorry, the page you are looking for doesn't exist.
-            <br />
-            It may have been moved or deleted.
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <Button
-              onClick={handleGoHome}
-              className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
-            >
-              <Home className="w-4 h-4 mr-2" />
-              Go Home
-            </Button>
-          </div>
-        </CardContent>
-      </Card>
+        <p className="text-xs text-gray-500 mb-3">Acompanhe a Formação Agêntica</p>
+        <div className="flex justify-center gap-5">
+          {redes.map(({ href, label, Icon }) => (
+            <a key={href} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label} className="text-gray-400 hover:text-orange-400 p-2">
+              <Icon size={24} />
+            </a>
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
