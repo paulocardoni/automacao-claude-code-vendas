@@ -5,18 +5,218 @@
   <!-- Páginas principais -->
   <url>
     <loc>https://formacaoagentica.com.br/</loc>
-    <lastmod>2026-05-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://formacaoagentica.com.br/blog</loc>
-    <lastmod>2026-05-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- Posts do blog (31 posts) -->
+  <!-- Posts do blog (51 posts) -->
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/posmortem-black-friday-com-ia-o-que-meta-e-google-mostraram</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post53-posmortem-black-friday-ia.png</image:loc>
+      <image:title>Capa do artigo sobre o pós-mortem da Black Friday com IA: janelas de análise, linha de base e modelo de prompt</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/mcp-tasks-elicitation-agentes-relatorio-em-segundo-plano-aprovacao</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post52-mcp-tasks-elicitation.png</image:loc>
+      <image:title>Capa do artigo sobre Tasks e Elicitation do MCP: agente em segundo plano pausando para aprovação antes de alterar orçamento</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/skills-sobre-mcp-o-que-muda-conectar-meta-google-ads-sheets-claude</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post51-skills-sobre-mcp.png</image:loc>
+      <image:title>Capa do artigo sobre skills sobre MCP: servidor entregando ferramentas e guias de uso ao Claude</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/mcp-google-workspace-gmail-drive-docs-sheets-agenda-ia</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post50-mcp-google-workspace.png</image:loc>
+      <image:title>Capa do artigo sobre o MCP do Google Workspace: Gmail, Drive, Docs, Sheets e Agenda conectados ao Claude com aprovação humana</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/catalogo-pronto-para-agentes-de-compra-dado-de-produto-novo-seo</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post49-catalogo-pronto-agentes-de-compra.png</image:loc>
+      <image:title>Capa do artigo sobre catálogo pronto para agentes de compra: checklist de atributos, variantes, preço comparativo e políticas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/como-reportar-trafego-ai-max-ao-cliente</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post48-reportar-trafego-ai-max.png</image:loc>
+      <image:title>Capa do artigo sobre como reportar o tráfego do AI Max ao cliente: parâmetros de rastreamento e comparação entre expansão e palavras-chave</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/comercio-por-agentes-acp-ucp-ap2-explicado-para-lojista</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post47-comercio-agentes-acp-ucp-ap2.png</image:loc>
+      <image:title>Capa do artigo sobre comércio por agentes: os protocolos ACP, UCP e AP2 e o papel do lojista</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/shopify-fall-26-connectors-shop-pay-agentes-sidekick</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post46-shopify-fall-26-agentes.png</image:loc>
+      <image:title>Capa do artigo sobre a Shopify Fall </image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/claude-duet-agente-proativo-anthropic-o-que-vem-por-ai</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post45-claude-duet-agente-proativo.png</image:loc>
+      <image:title>Capa do artigo sobre o Claude Duet: agente proativo em prévia de pesquisa com resumo da manhã e aprovação humana</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/auditoria-google-ads-claude-depois-do-ai-max</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post44-auditoria-google-ads-claude.png</image:loc>
+      <image:title>Capa do artigo sobre auditoria de conta Google Ads com Claude após o AI Max: checklist de cinco pontos e exemplos de prompts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/relatorio-cliente-automatizado-claude-google-ads-meta-planilhas</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post43-relatorio-automatizado-claude.png</image:loc>
+      <image:title>Capa do artigo sobre relatório de cliente automatizado: fluxo de Google Ads e Meta Ads para Claude e uma planilha</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/agencia-vende-clareza-nao-horas-de-operacao</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post42-agencia-vende-clareza.png</image:loc>
+      <image:title>Capa do artigo sobre o novo modelo de agência: de horas de operação para clareza, sinal e governança</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/anuncios-servicos-locais-performance-max-pay-per-lead</loc>
+    <lastmod>2026-09-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post41-servicos-locais-pmax-pay-per-lead.png</image:loc>
+      <image:title>Capa do artigo sobre Anúncios de Serviços Locais no Performance Max: o que se sabe e o que ainda falta confirmar</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/chatgpt-ads-plugin-ads-manager-hubspot-shopify</loc>
+    <lastmod>2026-09-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post40-chatgpt-ads-plugin-hubspot-shopify.png</image:loc>
+      <image:title>Capa do artigo sobre o plugin da Plataforma de Anúncios do ChatGPT: prompt criando campanha e integrações com HubSpot e Shopify</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/dsa-acaba-fevereiro-2027-checklist-migracao-leads</loc>
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post39-dsa-fevereiro-2027-migracao.png</image:loc>
+      <image:title>Capa do artigo sobre o fim do DSA em fevereiro de 2027: cronograma de seis etapas até a migração para o AI Max</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/google-ai-max-upgrade-automatico-o-que-revisar</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post38-google-ai-max-upgrade.png</image:loc>
+      <image:title>Capa do artigo sobre o upgrade automático para o AI Max do Google Ads: linha do tempo de abril a setembro e lista de revisão</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/andromeda-gem-criativo-novo-targeting-meta-ads</loc>
+    <lastmod>2026-08-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post37-andromeda-gem-criativo-meta.png</image:loc>
+      <image:title>Capa do artigo sobre Andromeda e GEM no Meta Ads: fluxo de entrega e matriz de persona, ângulo e formato de criativos</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/geo-aeo-negocio-local-citado-por-chatgpt-gemini-perplexity</loc>
+    <lastmod>2026-08-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post36-geo-aeo-negocio-local.png</image:loc>
+      <image:title>Capa do artigo sobre GEO e AEO para negócio local: checklist de seis itens e um painel de teste de perguntas em ChatGPT, Gemini e Perplexity</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/meta-ads-ai-connectors-gerenciar-campanhas-com-claude</loc>
+    <lastmod>2026-08-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post35-meta-ads-ai-connectors.png</image:loc>
+      <image:title>Capa do artigo sobre conectores de IA do Meta Ads: diagrama ligando a conta de anúncios a Claude e ChatGPT via MCP</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/anuncios-no-chatgpt-chegaram-ao-brasil</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post34-anuncios-chatgpt-brasil.png</image:loc>
+      <image:title>Capa do artigo sobre anúncios no ChatGPT no Brasil: painel com os planos Free e Go, anúncio identificado e orçamento de teste</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://formacaoagentica.com.br/blog/automatizar-dashboards-midia-claude-code-mcp</loc>
     <lastmod>2026-05-29</lastmod>

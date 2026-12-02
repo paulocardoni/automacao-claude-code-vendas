@@ -1308,6 +1308,1130 @@ Dashboards manuais são o "custo de oportunidade" que impede sua agência de esc
     tags: ["dashboard", "relatórios", "MCP", "Claude Code", "Meta Ads", "Google Ads", "GA4", "Artifacts", "sentinela", "automação"],
     seoDescription: "Como automatizar dashboards de mídia com Claude Code e MCP em 2026. De 21 horas para 4 minutos: APIs de Meta, Google e GA4 em HTML interativo com sentinela de anomalias.",
     seoKeywords: ["automatizar dashboard midia Claude Code", "relatorio automatico Meta Google", "MCP dashboard analytics", "sentinela performance Claude Code", "planilha automatica IA marketing"]
+  },
+  {
+    id: "34",
+    slug: "anuncios-no-chatgpt-chegaram-ao-brasil",
+    title: "Anúncios no ChatGPT chegaram ao Brasil: o que o gestor de tráfego precisa saber",
+    excerpt: "O ChatGPT começou a exibir anúncios no Brasil em 4 de agosto de 2026. Veja onde eles aparecem, quem os vê e para quais clientes vale um teste.",
+    tldr: "A OpenAI iniciou em 4 de agosto de 2026 um piloto de anúncios no ChatGPT para usuários brasileiros dos planos Free e Go. Os anúncios são identificados, ficam separados das respostas e, segundo a empresa, não as influenciam. Para o gestor, é um canal novo para testar com orçamento pequeno, medição própria e expectativa realista.",
+    content: `## O que aconteceu
+
+Em 4 de agosto de 2026, a OpenAI começou a exibir anúncios no ChatGPT para usuários no Brasil, que se tornou o oitavo mercado a receber o formato, depois de Estados Unidos, Canadá, Reino Unido, Austrália, Nova Zelândia, Japão e Coreia do Sul. A fase inicial é um piloto, com participação de grandes grupos de agências. Reportagens do período indicam que empresas brasileiras também passaram a ter acesso a uma plataforma de autoatendimento poucos dias depois.
+
+## Quem vê os anúncios
+
+Os anúncios aparecem para usuários dos planos gratuito e Go. Assinantes de planos pagos superiores continuam sem anúncios. A OpenAI afirma que o conteúdo é identificado como publicidade, fica separado da resposta da IA e não influencia o que o ChatGPT responde. A empresa também diz que não compartilha as conversas nem dados pessoais com anunciantes, e que a exibição é restrita a maiores de 18 anos.
+
+## O que muda para quem gerencia mídia
+
+Pense neste canal como mais um espaço de intenção. A pessoa está conversando para resolver um problema, e isso pode aproximar o anúncio de uma decisão. Ainda assim, é um canal novo, com poucos dados públicos de desempenho e recursos de medição em evolução. Trate como teste, não como substituição de Google ou Meta.
+
+## Para quem faz sentido testar primeiro
+
+- Clientes com ticket médio ou alto e ciclo de decisão que envolve pesquisa e comparação.
+- Serviços em que o cliente costuma perguntar à IA antes de contratar.
+- Contas com orçamento de teste separado, que não canibalize a mídia que já converte.
+
+## Como começar sem queimar verba
+
+1. Defina um orçamento de teste pequeno e uma meta de aprendizado, não de resultado.
+2. Prepare uma página de destino específica para esse tráfego, com evento de conversão próprio.
+3. Registre a origem do lead no CRM ou na planilha, para não depender só do relatório da plataforma.
+4. Compare custo por lead e qualidade do lead com os canais atuais, no mesmo período.
+5. Documente o que aprendeu e só então decida se escala.
+
+## O que ainda não se sabe
+
+Formatos, objetivos de campanha e medição devem mudar rápido, e a disponibilidade pode variar por plano e por conta. Confirme sempre as condições atuais no painel antes de prometer algo ao cliente.
+
+## Conclusão
+
+Anúncios dentro de conversas com IA são uma nova frente de mídia. Quem testar cedo, com método e orçamento controlado, vai entender o canal antes de a concorrência do cliente chegar.
+    `,
+    imageUrl: "/blog-images/post34-anuncios-chatgpt-brasil.png",
+    imageAlt: "Capa do artigo sobre anúncios no ChatGPT no Brasil: painel com os planos Free e Go, anúncio identificado e orçamento de teste",
+    category: "Notícias",
+    author: "Paulo Cardoni",
+    date: "2026-08-10",
+    readTime: 5,
+    tags: ["ChatGPT Ads", "anúncios no ChatGPT", "mídia paga", "gestor de tráfego", "OpenAI", "novos canais", "teste de mídia", "Brasil"],
+    seoDescription: "O ChatGPT começou a exibir anúncios no Brasil em agosto de 2026. Veja onde aparecem, quem os vê e como gestores de tráfego podem testar o canal com segurança.",
+    seoKeywords: ["anúncios no ChatGPT Brasil", "ChatGPT Ads gestor de tráfego", "como anunciar no ChatGPT", "OpenAI anúncios Brasil 2026", "novo canal de mídia paga IA"]
+  },
+  {
+    id: "35",
+    slug: "meta-ads-ai-connectors-gerenciar-campanhas-com-claude",
+    title: "Conectores de IA do Meta Ads: gerencie campanhas de dentro da ferramenta que você já usa",
+    excerpt: "O Meta abriu em beta o acesso de agentes como Claude e ChatGPT às contas de anúncios. Veja o que dá para fazer, os riscos e como começar com segurança.",
+    tldr: "Em 29 de abril de 2026, o Meta lançou em beta aberto os conectores de IA para anúncios, que ligam a conta de anúncios a agentes compatíveis com MCP, como Claude e ChatGPT. Dá para analisar desempenho, criar e editar campanhas em linguagem natural. O ideal é começar só com leitura e liberar escrita com critério.",
+    content: `## O que são os conectores de IA do Meta Ads
+
+Em 29 de abril de 2026, o Meta anunciou em beta aberto os Meta Ads AI Connectors. São um servidor MCP de anúncios e uma interface de linha de comando que criam um caminho autenticado entre a conta de anúncios e um agente de IA compatível. No lançamento, a cobertura citada inclui Claude e ChatGPT, com outras ferramentas previstas. Por ser beta, nem todo anunciante tem acesso completo e a disponibilidade depende do plano e da conta.
+
+## O que dá para fazer
+
+Segundo a cobertura do lançamento, o anunciante pode gerar relatórios de desempenho, criar e editar campanhas por linguagem natural, gerenciar catálogos de produtos e diagnosticar a qualidade do sinal. Tudo isso sem credenciais de desenvolvedor e sem montar integração por API.
+
+## Conector oficial ou ponte de terceiros?
+
+Antes, conectar a IA ao Meta Ads exigia soluções de terceiros ou integrações próprias. O conector oficial reduz atrito e dá ao Meta controle sobre a autorização. Para agências, o ponto prático é este: menos ferramentas no meio, mas os mesmos cuidados de acesso. Quem já usa uma ponte de terceiros deve comparar permissões, custo e limites antes de trocar.
+
+## Riscos que você precisa tratar
+
+- **Escrita é poder de gastar dinheiro.** Um agente com permissão de editar orçamentos pode errar, e o erro custa verba.
+- **Escopo de acesso.** Autorize só as contas necessárias e revise quem tem acesso.
+- **Beta.** Limites de uso e casos de borda podem não estar totalmente documentados.
+- **Privacidade e contrato.** Dados de cliente passando por uma IA exigem alinhamento com o cliente.
+
+## Como começar com segurança
+
+1. Conecte uma conta de teste ou uma conta pequena.
+2. Comece só com consultas: relatórios, comparação de períodos, diagnóstico de sinal.
+3. Peça sempre um resumo do que o agente pretende alterar antes de executar qualquer mudança.
+4. Só libere edição de campanha depois de um período de testes, com um registro de alterações.
+5. Documente o fluxo para o restante da equipe.
+
+## Conclusão
+
+O conector transforma a conversa com a IA em uma interface de gestão de anúncios. A vantagem é velocidade; o preço é disciplina. Quem tratar a escrita como uma permissão controlada ganha tempo sem perder o controle da verba.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post35-meta-ads-ai-connectors.png",
+    imageAlt: "Capa do artigo sobre conectores de IA do Meta Ads: diagrama ligando a conta de anúncios a Claude e ChatGPT via MCP",
+    category: "Meta Ads",
+    author: "Paulo Cardoni",
+    date: "2026-08-16",
+    readTime: 6,
+    tags: ["Meta Ads", "AI Connectors", "MCP", "Claude", "ChatGPT", "gestão de campanhas", "automação", "gestor de tráfego"],
+    seoDescription: "Meta Ads AI Connectors: como conectar Claude e ChatGPT à conta de anúncios via MCP, o que dá para fazer, os riscos e um roteiro seguro para começar.",
+    seoKeywords: ["Meta Ads AI Connectors", "conectar Claude ao Meta Ads", "MCP Meta Ads", "gerenciar campanhas com IA", "Meta Ads ChatGPT Claude"]
+  },
+  {
+    id: "36",
+    slug: "geo-aeo-negocio-local-citado-por-chatgpt-gemini-perplexity",
+    title: "GEO e AEO para negócio local: como seu cliente aparece nas respostas do ChatGPT, Gemini e Perplexity",
+    excerpt: "Checklist prático para o site e o perfil de um cliente local serem entendidos e citados por mecanismos de resposta com IA.",
+    tldr: "Não existe anúncio nem atalho para ser citado por uma IA. O que funciona é deixar o negócio fácil de entender e de confiar: Perfil da Empresa no Google completo, dados idênticos em todos os lugares, páginas que respondem perguntas reais, marcação estruturada e avaliações. Depois, teste as perguntas dos clientes nas plataformas todo mês.",
+    content: `## O que mudou na busca local
+
+Cada vez mais gente pergunta a um assistente de IA, em vez de abrir uma lista de resultados, quem contratar ou onde comprar. Mecanismos como ChatGPT, Gemini, Perplexity e as respostas de IA do Google sintetizam uma resposta e citam fontes. Isso abre espaço para a sigla da vez: GEO (otimização para mecanismos generativos) e AEO (otimização para mecanismos de resposta).
+
+Um ponto de honestidade: nenhuma dessas plataformas publica uma fórmula de ranking para recomendações locais. Quem vende uma fórmula está inventando. O que existe são boas práticas que aumentam a chance de o negócio ser entendido e citado.
+
+## O checklist
+
+**1. Perfil da Empresa no Google completo e vivo.** Categoria correta, serviços, horários, fotos, perguntas e respostas e publicações recentes. O Gemini e as respostas de IA do Google se apoiam nesses dados, e outras plataformas cruzam com eles.
+
+**2. Consistência de nome, endereço e telefone.** O nome do negócio precisa ser idêntico no site, no Perfil no Google, nas redes e nos diretórios. Variações pequenas atrapalham o cruzamento de informação.
+
+**3. Páginas que respondem perguntas reais.** Liste as 15 perguntas que o cliente faz antes de contratar e responda cada uma de forma direta, no início de uma seção, com a resposta antes da explicação.
+
+**4. Marcação estruturada.** Dados de negócio local e de perguntas frequentes em formato legível por máquina ajudam a IA a entender o que o negócio faz, onde atua e como contatar.
+
+**5. Prova e reputação.** Avaliações recentes, menções em diretórios do setor e cases com nome, cidade e resultado. A IA tende a confiar em informação confirmada em mais de um lugar.
+
+**6. Diretórios e fontes de terceiros.** Algumas plataformas respondem com base em diretórios e matérias que se destacam na categoria. Cuide dos principais do setor.
+
+## Como medir
+
+Monte uma lista de dez perguntas que o cliente do seu cliente faria. Rode cada uma no ChatGPT, no Gemini, no Perplexity e nas respostas de IA do Google. Anote se o negócio aparece, o que é dito sobre ele e quais fontes são citadas. Repita todo mês e compare.
+
+## Armadilhas
+
+- Prometer ao cliente posição ou citação garantida.
+- Esquecer de atualizar horários, telefone e serviços depois de uma mudança.
+- Otimizar só o site e ignorar o Perfil da Empresa e os diretórios.
+
+## Conclusão
+
+GEO local é, em grande parte, o bom SEO local com mais disciplina de dados e clareza de resposta. Faça o básico muito bem, meça mensalmente e mostre ao cliente a evolução.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post36-geo-aeo-negocio-local.png",
+    imageAlt: "Capa do artigo sobre GEO e AEO para negócio local: checklist de seis itens e um painel de teste de perguntas em ChatGPT, Gemini e Perplexity",
+    category: "SEO",
+    author: "Paulo Cardoni",
+    date: "2026-08-22",
+    readTime: 7,
+    tags: ["GEO", "AEO", "SEO local", "Perfil da Empresa no Google", "ChatGPT", "Gemini", "Perplexity", "negócio local"],
+    seoDescription: "Checklist de GEO e AEO para negócios locais: como o site e o Perfil da Empresa de um cliente podem ser citados por ChatGPT, Gemini e Perplexity.",
+    seoKeywords: ["GEO negócio local", "AEO checklist", "aparecer no ChatGPT empresa local", "SEO para IA", "Perfil da Empresa Google IA"]
+  },
+  {
+    id: "37",
+    slug: "andromeda-gem-criativo-novo-targeting-meta-ads",
+    title: "Andromeda e GEM: por que o criativo virou o novo targeting no Meta Ads",
+    excerpt: "Como o sistema de entrega do Meta decide quais anúncios mostrar e como produzir diversidade criativa de verdade, com ajuda da IA, em vez de dez variações do mesmo anúncio.",
+    tldr: "Andromeda escolhe quais anúncios são elegíveis para cada pessoa e GEM ajuda a prever quais vão performar. Na prática, anúncios parecidos disputam entrega entre si. A alavanca do gestor passou a ser a diversidade real de conceitos: ideia, formato e mensagem diferentes, com estrutura de conta enxuta e uma campanha separada de testes.",
+    content: `## Duas siglas que mudaram a rotina
+
+**Andromeda** é a etapa de recuperação do sistema de anúncios do Meta. Ela decide quais anúncios ficam elegíveis para uma impressão, escolhendo, segundo o Meta, alguns milhares de anúncios relevantes entre dezenas de milhões de candidatos. **GEM**, o modelo generativo de recomendação de anúncios, ajuda os modelos de ranking a prever quais anúncios da lista curta tendem a gerar resultado.
+
+A ordem de entrega, resumida: Andromeda monta a lista, GEM e os modelos de ranking pontuam, e o leilão usa lance e orçamento. Os números de ganho divulgados vêm do próprio Meta, então leia como informação da plataforma, não como auditoria independente.
+
+## O que isso significa para o criativo
+
+Anunciantes relatam que anúncios muito parecidos acabam dividindo a entrega entre si. Dez variações do mesmo vídeo com cores diferentes aumentam a quantidade de anúncios, mas não a quantidade de opções reais para o sistema. O que ajuda é trazer uma mensagem nova ou alcançar um tipo de comprador novo.
+
+Regra simples: **fadiga pede versão nova; semelhança pede conceito novo.**
+
+## Como produzir diversidade real com IA
+
+Use uma matriz em vez de pedir "mais variações":
+
+- **Persona:** quem decide, quem influencia, quem tem medo de errar.
+- **Ângulo:** preço, prova, urgência, medo de perder, comparação, prática.
+- **Formato:** vídeo curto com gancho, depoimento, demonstração, carrossel, imagem estática.
+
+Peça ao Claude para cruzar persona, ângulo e formato e devolver conceitos que sejam realmente diferentes entre si, cada um com gancho, promessa e prova. Depois, descarte os que se parecem.
+
+## Estrutura de conta que ajuda
+
+- Menos campanhas e conjuntos, com públicos mais amplos, para dar mais dados ao sistema.
+- Uma campanha de testes separada, para novos conceitos ganharem entrega antes de escalar.
+- Janela sem mexer, para não reiniciar aprendizado com edições frequentes.
+
+## Quanto criativo é suficiente?
+
+Não existe número fixo. Depende do investimento, do tamanho do público e da velocidade com que os vencedores cansam. Comece medindo: quantos conceitos distintos estão ativos, quantos recebem entrega relevante e quanto tempo um vencedor dura.
+
+## Conclusão
+
+O Meta trocou o controle fino de público por uma disputa de relevância criativa. O gestor que usa a IA para gerar conceitos diferentes, e não só variações, entrega ao sistema o que ele precisa para aprender.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post37-andromeda-gem-criativo-meta.png",
+    imageAlt: "Capa do artigo sobre Andromeda e GEM no Meta Ads: fluxo de entrega e matriz de persona, ângulo e formato de criativos",
+    category: "Meta Ads",
+    author: "Paulo Cardoni",
+    date: "2026-08-28",
+    readTime: 7,
+    tags: ["Andromeda", "GEM", "Meta Ads", "criativos", "diversidade criativa", "Advantage+", "IA generativa", "performance"],
+    seoDescription: "Entenda Andromeda e GEM no Meta Ads e como produzir diversidade criativa real com IA: matriz persona, ângulo e formato, e estrutura de conta que ajuda.",
+    seoKeywords: ["Andromeda Meta Ads", "GEM Meta", "diversidade criativa Meta Ads", "criativos com IA Meta", "Meta Ads 2026 criativo targeting"]
+  },
+  {
+    id: "38",
+    slug: "google-ai-max-upgrade-automatico-o-que-revisar",
+    title: "Upgrade automático para o AI Max: o que o gestor perde de controle e o que revisar hoje",
+    excerpt: "O Google começou em setembro a migrar campanhas com criativos criados automaticamente e correspondência ampla no nível da campanha. Veja o que muda e a lista de revisão.",
+    tldr: "O AI Max reúne correspondência de termos de pesquisa, personalização de texto e expansão de URL final. A migração automática de campanhas com ativos criados automaticamente e correspondência ampla no nível da campanha começou em setembro de 2026. Como não há opt-out formal, o caminho é migrar de forma voluntária, configurando exclusões e orientações antes dos padrões do Google.",
+    content: `## O que é o AI Max
+
+O AI Max para pesquisa não é um tipo novo de campanha. É um conjunto de recursos dentro das campanhas de pesquisa existentes: correspondência de termos de pesquisa, personalização de texto e expansão de URL final. Ele saiu do beta em abril de 2026.
+
+## A linha do tempo, resumida
+
+- **15 de abril de 2026:** o Google anunciou upgrades automáticos para campanhas elegíveis com Anúncios Dinâmicos de Pesquisa (DSA), ativos criados automaticamente ou correspondência ampla no nível da campanha.
+- **11 de junho de 2026:** o Google adiou a extinção e o upgrade automático do DSA para fevereiro de 2027. Os outros dois upgrades não foram adiados.
+- **Setembro de 2026:** campanhas com ativos criados automaticamente ou correspondência ampla no nível da campanha começaram a ser atualizadas. A cobertura do mercado indica que a criação de novas configurações desse tipo foi bloqueada antes, em agosto.
+
+Detalhes de datas variam entre fontes, então confirme as notificações dentro da própria conta.
+
+## O que cada upgrade liga por padrão
+
+- **Ativos criados automaticamente:** correspondência de termos de pesquisa e personalização de texto.
+- **Correspondência ampla no nível da campanha:** correspondência de termos de pesquisa.
+- **DSA (quando migrar):** os três recursos.
+
+Não há opt-out formal. A forma de escolher recursos é migrar voluntariamente antes que os padrões sejam aplicados.
+
+## O que você perde de controle
+
+Em termos práticos, perde-se previsibilidade sobre quais consultas disparam o anúncio, qual texto aparece e para qual página o clique vai. Algumas coberturas também alertam que anúncios fixados (RSA pinned) podem não ser respeitados com expansão de URL, e que a correspondência completa depende de lances automáticos. Lance manual de CPC não suporta o conjunto completo.
+
+## Lista de revisão para hoje
+
+1. Identifique quais campanhas têm ativos criados automaticamente ou correspondência ampla no nível da campanha.
+2. Exporte o desempenho de 90 dias como linha de base: CPA, CPL, ROAS, parcela de impressões, termos de pesquisa.
+3. Defina lista de marcas, termos excluídos e URLs excluídas antes de qualquer migração.
+4. Escreva orientações de texto: tom, termos proibidos, promessas que o cliente não pode fazer.
+5. Revise o modelo de URL de rastreamento e a forma como o parâmetro de destino é tratado.
+6. Verifique conformidade jurídica do texto gerado, em setores regulados.
+7. Reserve duas semanas de aprendizado antes de mexer pesado em palavras negativas.
+
+## Conclusão
+
+O AI Max não é bom nem ruim por si só: o resultado depende de quanta orientação o gestor dá antes. Quem configura exclusões e limites antes do upgrade mantém a decisão; quem espera o padrão aceita a decisão do Google.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post38-google-ai-max-upgrade.png",
+    imageAlt: "Capa do artigo sobre o upgrade automático para o AI Max do Google Ads: linha do tempo de abril a setembro e lista de revisão",
+    category: "Notícias",
+    author: "Paulo Cardoni",
+    date: "2026-09-04",
+    readTime: 7,
+    tags: ["AI Max", "Google Ads", "correspondência ampla", "ativos criados automaticamente", "DSA", "migração automática", "pesquisa", "gestor de tráfego"],
+    seoDescription: "Upgrade automático para o AI Max no Google Ads: linha do tempo, o que cada migração liga por padrão e uma lista de revisão para o gestor de tráfego.",
+    seoKeywords: ["AI Max Google Ads", "upgrade automático AI Max", "ativos criados automaticamente Google Ads", "correspondência ampla campanha AI Max", "o que revisar AI Max"]
+  },
+  {
+    id: "39",
+    slug: "dsa-acaba-fevereiro-2027-checklist-migracao-leads",
+    title: "O DSA acaba em fevereiro de 2027: checklist de migração para contas de geração de leads",
+    excerpt: "Plano semana a semana para quem tem clientes de lead, como esquadrias e serviços locais, migrarem do DSA para o AI Max sem perder a operação.",
+    tldr: "O Google adiou a migração automática do Anúncios Dinâmicos de Pesquisa para fevereiro de 2027. Isso dá tempo, mas não dispensa o planejamento. O caminho seguro é registrar a linha de base, testar com experimento de pelo menos 14 dias, configurar controles antes de migrar e só então passar as campanhas de maior gasto.",
+    content: `## O que mudou no calendário
+
+Em 11 de junho de 2026, o Google adiou o fim do DSA e o upgrade automático dessas campanhas para fevereiro de 2027. A cobertura do mercado aponta um lembrete a contas afetadas em meados de janeiro e a migração automática ao longo de fevereiro, quando a criação de novos grupos de anúncios DSA também deixa de existir. Confirme sempre as notificações da sua conta, porque datas finas mudam.
+
+Na migração, as campanhas DSA viram AI Max com os três recursos ligados: correspondência de termos de pesquisa, personalização de texto e expansão de URL final. O Google afirma que os controles legados de URL são preservados.
+
+## Por que contas de lead merecem atenção extra
+
+Em geração de leads, o DSA costuma funcionar como rede de segurança: pega buscas de cauda longa que as palavras-chave não cobrem. Se esse papel não for documentado, a migração pode mudar o tipo de lead sem ninguém perceber. Em clientes de esquadrias e serviços locais, uma consulta fora do perfil vira lead ruim e custo.
+
+## Plano semana a semana
+
+**Semana 1: inventário.** Liste todas as campanhas DSA, o gasto, os leads e o papel de cada uma: exploratória, cauda longa ou segurança.
+
+**Semana 2: linha de base.** Exporte 90 dias por campanha: CPL, taxa de conversão, qualidade do lead no CRM, parcela de impressões e termos de pesquisa.
+
+**Semana 3: controles.** Defina lista de marcas, termos excluídos, URLs excluídas e orientações de texto. Corrija o modelo de rastreamento de URL.
+
+**Semanas 4 e 5: experimento.** Rode o experimento do Google em uma ou duas campanhas de volume médio, por no mínimo 14 dias. Defina antes o critério de sucesso: CPL e taxa de lead qualificado.
+
+**Semana 6: decisão.** Compare com a linha de base. Se a qualidade do lead cair, ajuste exclusões antes de migrar mais campanhas.
+
+**Semanas 7 em diante: migração.** Comece pelas de maior gasto, uma por vez, com duas semanas de aprendizado entre elas.
+
+## O que reportar ao cliente
+
+- Quais campanhas migraram e quando.
+- O que o AI Max expandiu em relação ao que já existia.
+- Qualidade do lead, não só volume.
+- Alterações de configuração, com data.
+
+## Conclusão
+
+Ter até fevereiro de 2027 é uma vantagem. Use o tempo para aprender com um experimento controlado em vez de aceitar o padrão no último mês.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post39-dsa-fevereiro-2027-migracao.png",
+    imageAlt: "Capa do artigo sobre o fim do DSA em fevereiro de 2027: cronograma de seis etapas até a migração para o AI Max",
+    category: "Estratégia",
+    author: "Paulo Cardoni",
+    date: "2026-09-10",
+    readTime: 7,
+    tags: ["DSA", "AI Max", "Google Ads", "geração de leads", "migração", "esquadrias", "serviços locais", "experimentos"],
+    seoDescription: "DSA acaba em fevereiro de 2027: plano semana a semana para migrar campanhas de geração de leads para o AI Max, com experimento e controles.",
+    seoKeywords: ["DSA fevereiro 2027", "migração DSA AI Max", "Anúncios Dinâmicos de Pesquisa fim", "Google Ads geração de leads AI Max", "checklist migração AI Max"]
+  },
+  {
+    id: "40",
+    slug: "chatgpt-ads-plugin-ads-manager-hubspot-shopify",
+    title: "Campanhas do ChatGPT por prompt: o plugin do Ads Manager e as integrações com HubSpot e Shopify",
+    excerpt: "Em 16 de setembro de 2026 a OpenAI lançou criação e análise de campanhas por linguagem natural e as primeiras integrações com CRM e e-commerce.",
+    tldr: "A OpenAI lançou em 16 de setembro de 2026 um plugin da Plataforma de Anúncios para criar, atualizar e analisar campanhas dentro do ChatGPT por prompts, além de assistência de IA para sugerir texto e imagem e uma opção de personalização de texto. A HubSpot é a primeira parceira de CRM e a Shopify a primeira de e-commerce, esta última disponível para comerciantes dos EUA.",
+    content: `## O que foi anunciado
+
+Em 16 de setembro de 2026, a OpenAI apresentou novas experiências de IA para o ChatGPT Anúncios.
+
+**Plugin da Plataforma de Anúncios.** Anunciantes podem usar prompts em linguagem natural para criar, atualizar e analisar campanhas diretamente no ChatGPT. Dá para transformar um site ou um briefing em campanha, revisar desempenho e receber sugestões de próximos passos.
+
+**IA dentro da própria Plataforma de Anúncios.** Ao criar um anúncio, o anunciante recebe sugestões de texto e imagem baseadas na página de destino e no objetivo. Ele pode revisar e editar antes de incluir na campanha.
+
+**Personalização de texto com IA (opcional).** Ajusta títulos e descrições ao contexto da conversa e pode traduzir o texto automaticamente para o idioma preferido do usuário.
+
+## Integrações
+
+- **HubSpot:** descrita como a primeira parceira de CRM. Quem gerencia clientes na HubSpot pode conectar uma conta de ChatGPT Anúncios, criar e acompanhar anúncios e fazer o seguimento de leads dentro da própria HubSpot.
+- **Shopify:** descrita como a primeira parceira de e-commerce. Um aplicativo de ChatGPT Anúncios na loja de aplicativos permite criar e acompanhar campanhas, com produtos já conectados pelo Catálogo da Shopify. O anúncio informa que isso vale para comerciantes sediados nos EUA.
+
+## Sponsored Agents
+
+A OpenAI também citou os Sponsored Agents, que permitem ao usuário iniciar uma conversa com um agente patrocinado após clicar em um anúncio. Segundo o texto, é um recurso em teste, não disponível de forma geral. As políticas de publicidade, de acordo com a empresa, não mudaram.
+
+## O que fazer com isso
+
+1. **Teste a criação por prompt**, mas revise tudo antes de ativar. A IA sugere, o gestor aprova.
+2. **Se o cliente usa HubSpot**, a integração fecha o ciclo entre anúncio e lead, algo valioso para medir qualidade.
+3. **Se o cliente usa Shopify fora dos EUA**, o aplicativo ainda não é a opção. Confirme antes de planejar.
+4. **Meça por conta própria.** Mantenha evento de conversão, origem do lead e comparação com outros canais.
+
+## Uma observação para agências
+
+Quando a criação de campanhas vira conversa, o diferencial do gestor sai da operação do painel e vai para briefing, estratégia, controle de qualidade e interpretação de resultado. Vale começar a documentar esses processos agora.
+
+## Conclusão
+
+Os anúncios no ChatGPT estão ganhando as mesmas camadas de automação que Google e Meta. Quem dominar a revisão crítica das sugestões da IA terá vantagem na operação.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post40-chatgpt-ads-plugin-hubspot-shopify.png",
+    imageAlt: "Capa do artigo sobre o plugin da Plataforma de Anúncios do ChatGPT: prompt criando campanha e integrações com HubSpot e Shopify",
+    category: "Notícias",
+    author: "Paulo Cardoni",
+    date: "2026-09-18",
+    readTime: 6,
+    tags: ["ChatGPT Ads", "Plataforma de Anúncios", "HubSpot", "Shopify", "OpenAI", "campanhas por prompt", "Sponsored Agents", "automação"],
+    seoDescription: "OpenAI lança plugin do Ads Manager para criar e analisar campanhas do ChatGPT por prompt, com integrações HubSpot e Shopify. Veja o que muda para gestores.",
+    seoKeywords: ["plugin Ads Manager ChatGPT", "ChatGPT Anúncios HubSpot", "ChatGPT Ads Shopify", "criar campanha por prompt", "OpenAI anúncios setembro 2026"]
+  },
+  {
+    id: "41",
+    slug: "anuncios-servicos-locais-performance-max-pay-per-lead",
+    title: "Anúncios de Serviços Locais no Performance Max: o que se sabe e o que ainda falta confirmar",
+    excerpt: "O Google sinaliza reunir os Anúncios de Serviços Locais dentro do Performance Max com metas de pagamento por lead. Veja o que já dá para dizer e o que checar antes de avisar o cliente.",
+    tldr: "Há indícios de que o Google está consolidando os Anúncios de Serviços Locais na interface principal do Google Ads, dentro de campanhas Performance Max com metas de pagamento por lead. A informação disponível é parcial e sem data de lançamento. Antes de planejar mudanças, confirme na documentação oficial se o formato existe para o seu país e segmento.",
+    content: `## O que foi noticiado
+
+Uma publicação do mercado menciona que o Google estaria reunindo os Anúncios de Serviços Locais na interface principal do Google Ads, sob o nome de campanhas Performance Max com metas de pagamento por lead. O texto descreve a mudança como operacional: ela afetaria painéis, orçamento, controles de lance e relatórios históricos, mais do que a forma como os leads são gerados ou cobrados.
+
+## O que ainda não está claro
+
+- **Data de lançamento:** a fonte não informa.
+- **Países e segmentos:** não há confirmação sobre disponibilidade para o Brasil nem para categorias específicas.
+- **Detalhes de cobrança e verificação:** não foram descritos.
+
+Por isso, esta é uma notícia para acompanhar, não para agir às cegas. Antes de comunicar qualquer coisa a um cliente, vale confirmar na documentação oficial do Google Ads e no painel da própria conta.
+
+## Por que clientes de serviço local devem prestar atenção
+
+Quem vive de chamada e orçamento, como serviços de reparo, instalação e esquadrias, depende de um fluxo de lead previsível. Mudança de painel e de relatório pode quebrar comparações históricas e a rotina de acompanhamento.
+
+## O que preparar desde já
+
+1. **Documente o estado atual:** como os leads chegam hoje, custo por lead, volume e qualidade.
+2. **Salve relatórios históricos:** exporte antes de qualquer migração para manter a comparação.
+3. **Alinhe o rastreamento:** garanta que chamadas e formulários tenham eventos de conversão bem definidos.
+4. **Configure um alerta:** acompanhe as notificações dentro da conta e a documentação do Google.
+
+## Como o Claude ajuda nisso
+
+Peça ao Claude para montar um inventário das campanhas de serviço local do cliente, com custo por lead, origem e qualidade, e para comparar períodos. Esse arquivo vira a sua linha de base quando a mudança chegar.
+
+## Conclusão
+
+Ainda faltam datas e detalhes. Quem se prepara com linha de base e rastreamento limpo atravessa a transição sem perder a leitura do desempenho.
+    `,
+    imageUrl: "/blog-images/post41-servicos-locais-pmax-pay-per-lead.png",
+    imageAlt: "Capa do artigo sobre Anúncios de Serviços Locais no Performance Max: o que se sabe e o que ainda falta confirmar",
+    category: "Notícias",
+    author: "Paulo Cardoni",
+    date: "2026-09-24",
+    readTime: 4,
+    tags: ["Performance Max", "Anúncios de Serviços Locais", "pay-per-lead", "Google Ads", "serviços locais", "geração de leads", "relatórios", "tracking"],
+    seoDescription: "Google pode reunir Anúncios de Serviços Locais no Performance Max com metas de pagamento por lead. Veja o que se sabe, o que falta confirmar e como se preparar.",
+    seoKeywords: ["Anúncios de Serviços Locais Performance Max", "pay-per-lead Google Ads", "Local Services Ads mudança", "Google Ads serviços locais 2026", "preparar conta serviço local"]
+  },
+  {
+    id: "42",
+    slug: "agencia-vende-clareza-nao-horas-de-operacao",
+    title: "O modelo de agência muda: venda clareza, não horas de operação",
+    excerpt: "Quando a plataforma automatiza a execução, o valor da agência migra para estratégia, qualidade do sinal, governança e interpretação de negócio. Como se posicionar.",
+    tldr: "Com AI Max, Advantage+ e agentes de IA, a operação de campanha fica cada vez mais automatizada. O valor percebido da agência se desloca de profundidade de montagem para estratégia, qualidade de sinal, exclusões, governança, medição e leitura do contexto do negócio. Controle passa a significar expansão governada, com pontos de revisão transparentes.",
+    content: `## O deslocamento do valor
+
+Uma análise do mercado sobre a transição para o AI Max descreve o produto como uma camada de controle dentro da pesquisa, não como um tipo novo de campanha. O argumento central é que o valor da agência sai da profundidade de montagem manual e vai para estratégia, qualidade de sinal, exclusões, governança, medição e interpretação do contexto do negócio.
+
+As palavras-chave continuam importantes, mas já não cobrem toda a demanda alcançável. Isso muda o significado de "ter controle".
+
+## Controle como expansão governada
+
+Antes, controle era especificar cada consulta. Agora é definir limites e acompanhar a expansão: marca, exclusões, orientações de texto, páginas permitidas, pontos de revisão e uma rotina de olhar os termos de pesquisa a cada uma ou duas semanas.
+
+Um ponto delicado: o trabalho de governança pode aumentar mesmo quando a performance melhora. A agência precisa explicar ao cliente por que há mais trabalho de supervisão, não menos.
+
+## O que vender no lugar de horas
+
+- **Clareza de objetivo:** o que é um lead bom, o que vale pagar por ele e quando dizer não.
+- **Qualidade de sinal:** conversões bem definidas, dados de CRM devolvidos às plataformas e rastreamento confiável.
+- **Governança:** exclusões, aprovações, registro de mudanças e responsabilidade.
+- **Leitura de negócio:** conectar mídia a margem, capacidade de atendimento e sazonalidade.
+- **Velocidade de aprendizado:** experimentos com hipótese, critério de sucesso e conclusão registrada.
+
+## Um exercício de posicionamento
+
+Pegue a lista de serviços da agência e marque, para cada item, se uma plataforma já faz isso sozinha. O que sobrar é o que você vende. Provavelmente aparece algo como diagnóstico, estratégia de oferta, estrutura de dados, criativo com ideia e relatório que leva a decisão.
+
+## Como a IA entra nesse modelo
+
+A IA absorve o trabalho repetitivo: relatórios, auditorias, rascunhos de proposta, resumos. O tempo liberado vai para conversa com o cliente e para a análise que pede julgamento. A promessa deixa de ser "eu opero a sua conta" e passa a ser "eu transformo a automação em resultado do seu negócio".
+
+## Cuidados
+
+- Não prometa controle que a plataforma não entrega mais.
+- Documente decisões e alterações; a transparência é parte do produto.
+- Reajuste preço e escopo para refletir valor, não tempo gasto.
+
+## Conclusão
+
+Agências pequenas têm uma vantagem: podem mudar de modelo mais rápido. Quem vender clareza, dados e governança, com a IA fazendo o trabalho braçal, ocupa o espaço que a automação abriu.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post42-agencia-vende-clareza.png",
+    imageAlt: "Capa do artigo sobre o novo modelo de agência: de horas de operação para clareza, sinal e governança",
+    category: "Estratégia",
+    author: "Paulo Cardoni",
+    date: "2026-10-01",
+    readTime: 6,
+    tags: ["agência de marketing", "AI Max", "governança", "posicionamento", "IA para agências", "estratégia", "precificação", "gestor de tráfego"],
+    seoDescription: "Com a automação de AI Max e Advantage+, o valor da agência migra para estratégia, sinal e governança. Veja como se posicionar vendendo clareza, não horas.",
+    seoKeywords: ["modelo de agência IA", "como agência se posiciona automação", "vender clareza agência", "governança AI Max", "futuro das agências de tráfego"]
+  },
+  {
+    id: "43",
+    slug: "relatorio-cliente-automatizado-claude-google-ads-meta-planilhas",
+    title: "Relatório de cliente automatizado: Claude + Google Ads + Meta Ads + Planilhas, passo a passo",
+    excerpt: "Um fluxo prático para puxar dados das plataformas, consolidar em uma planilha e gerar o relatório do cliente com texto de análise, sem copiar e colar.",
+    tldr: "O fluxo tem cinco partes: conectar as fontes (Google Ads e Meta Ads) e a planilha, definir um modelo fixo de métricas, pedir ao Claude a consolidação e a análise, revisar com uma lista de conferência e agendar a repetição. A IA monta e explica; você aprova antes de enviar ao cliente.",
+    content: `## O objetivo
+
+Reduzir o tempo de relatório sem perder qualidade. O Claude puxa os números, organiza, compara períodos e escreve a análise. Você confere e envia.
+
+## Passo 1: conecte as fontes
+
+Você precisa de três pontas conectadas ao Claude: Google Ads, Meta Ads e uma planilha (por exemplo, no Google Planilhas). Para o Meta, existe o conector oficial de anúncios por MCP, em beta. Para o Google Ads, use um conector MCP de sua escolha. Em todos os casos, comece com acesso só de leitura.
+
+## Passo 2: defina o modelo do relatório
+
+Antes de pedir qualquer coisa à IA, decida o que entra. Um modelo enxuto para um cliente de geração de leads:
+
+- Investimento, impressões, cliques, CTR, CPC.
+- Leads, custo por lead, taxa de conversão.
+- Qualidade do lead (do CRM ou da planilha).
+- Comparação com o período anterior.
+- Três destaques, três problemas e três ações para o próximo período.
+
+Escreva isso uma vez, num arquivo de instruções, para o Claude usar sempre igual.
+
+## Passo 3: o prompt base
+
+Use algo assim, adaptando ao cliente:
+
+"Consulte as campanhas do cliente X no Google Ads e no Meta Ads de 01/mm a 07/mm e compare com o período anterior. Preencha a aba Semana da planilha, seguindo o modelo. Depois escreva um resumo de até 200 palavras em linguagem simples, apontando o que melhorou, o que piorou e por quê. Não invente números: se algum dado não estiver disponível, diga qual."
+
+## Passo 4: revisão com lista de conferência
+
+A IA erra de forma discreta, então confira sempre:
+
+1. Os totais batem com o painel das plataformas?
+2. O período e a moeda estão corretos?
+3. A explicação das variações é sustentada por dados, ou é uma suposição?
+4. Há campanha pausada ou com mudança de orçamento no período que explica o resultado?
+5. O texto não promete o que o cliente não pode esperar?
+
+## Passo 5: transforme em rotina
+
+Quando o relatório estiver estável, agende a geração semanal e envie o rascunho a você, não ao cliente. A aprovação humana é o último passo.
+
+## Erros comuns
+
+- Pedir o relatório sem fixar o modelo, o que gera um formato diferente toda semana.
+- Misturar atribuição de plataforma e leads reais do CRM sem avisar.
+- Compartilhar dados de clientes diferentes na mesma conversa.
+
+## Conclusão
+
+Um bom relatório automatizado não elimina o gestor; elimina o copiar e colar. O tempo ganho vai para a conversa de análise com o cliente, que é o que ele realmente valoriza.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post43-relatorio-automatizado-claude.png",
+    imageAlt: "Capa do artigo sobre relatório de cliente automatizado: fluxo de Google Ads e Meta Ads para Claude e uma planilha",
+    category: "Automação",
+    author: "Paulo Cardoni",
+    date: "2026-10-08",
+    readTime: 8,
+    tags: ["relatório automatizado", "Claude", "Google Ads", "Meta Ads", "Google Planilhas", "MCP", "automação", "relatório de cliente"],
+    seoDescription: "Passo a passo para automatizar o relatório de cliente com Claude, Google Ads, Meta Ads e Planilhas: conexões, modelo, prompt, revisão e agendamento.",
+    seoKeywords: ["relatório automatizado Claude", "relatório cliente Google Ads Meta Ads IA", "automatizar relatório de tráfego", "Claude Planilhas Google Ads", "relatório semanal com IA"]
+  },
+  {
+    id: "44",
+    slug: "auditoria-google-ads-claude-depois-do-ai-max",
+    title: "Auditoria de conta Google Ads com Claude depois do AI Max: prompts e checklist",
+    excerpt: "Um roteiro de auditoria para contas com AI Max ligado: configurações, termos de pesquisa, rastreamento, lances e sobreposição com Performance Max, com prompts prontos.",
+    tldr: "Com o AI Max, a auditoria muda de foco: além de palavras-chave e anúncios, é preciso olhar quais recursos estão ligados, o que o Google expandiu, como o rastreamento trata a URL, se o lance suporta a correspondência completa e se há sobreposição com Performance Max. O Claude acelera a leitura de dados, e você decide.",
+    content: `## O que auditar agora
+
+Em contas com AI Max, o risco está no que você não escolheu. A auditoria precisa responder cinco perguntas.
+
+## Checklist
+
+**1. Configuração por campanha.** Quais recursos estão ligados: correspondência de termos de pesquisa, personalização de texto, expansão de URL final? Há lista de marcas, termos excluídos, URLs excluídas e orientações de texto?
+
+**2. Termos de pesquisa e origem.** Dá para separar o que veio da correspondência expandida? Os relatórios do AI Max trazem uma coluna de origem, e o parâmetro de rastreamento da correspondência de termos de pesquisa ajuda a levar essa informação até o site e ao CRM.
+
+**3. Lances.** A correspondência completa depende de lances automáticos. Campanhas com CPC manual não suportam o conjunto completo de recursos.
+
+**4. Anúncios fixados e URLs.** Com expansão de URL, ativos fixados podem não ser respeitados. Verifique se algum texto obrigatório, como aviso legal, depende de fixação.
+
+**5. Sobreposição com Performance Max.** Quando campanhas competem, o Ad Rank decide quem serve. Monitore o canibalismo.
+
+**Extra:** conferir a saúde do rastreamento de conversões e o modelo de URL de rastreamento, em especial o tratamento do parâmetro de destino.
+
+## Prompts prontos
+
+Exporte os dados em planilha e use:
+
+- "Analise a aba Termos. Separe termos que parecem ter vindo da correspondência expandida e classifique cada grupo como relevante, duvidoso ou irrelevante para um cliente de [segmento] em [cidade]. Liste os 20 termos que mais gastaram sem conversão."
+- "Compare as duas últimas semanas com o período anterior por campanha. Aponte onde custo por lead subiu mais de 20% e liste as mudanças de configuração registradas no período."
+- "Revise os textos dos anúncios. Aponte qualquer promessa, preço ou prazo que o cliente não possa cumprir."
+- "Monte uma lista de termos excluídos sugeridos com justificativa. Não aplique nada: eu aprovo cada item."
+
+## Regras de segurança
+
+1. O Claude lê e sugere; você aplica as mudanças.
+2. Nunca peça ao agente para alterar orçamento, lance ou status sem aprovação por item.
+3. Guarde um registro de alterações com data e motivo.
+4. Dê duas semanas de aprendizado antes de mudanças grandes em palavras negativas.
+
+## Como entregar ao cliente
+
+Um resumo de uma página: o que encontramos, o que mudamos, o que vamos monitorar e o que esperar. Linguagem simples, sem jargão da plataforma.
+
+## Conclusão
+
+Auditar uma conta com AI Max é menos olhar o que está escrito e mais entender o que foi expandido. O Claude lê as planilhas em minutos; o julgamento do que é lead bom continua com você.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post44-auditoria-google-ads-claude.png",
+    imageAlt: "Capa do artigo sobre auditoria de conta Google Ads com Claude após o AI Max: checklist de cinco pontos e exemplos de prompts",
+    category: "Tutorial",
+    author: "Paulo Cardoni",
+    date: "2026-10-15",
+    readTime: 8,
+    tags: ["auditoria Google Ads", "AI Max", "Claude", "prompts", "termos de pesquisa", "checklist", "Performance Max", "gestor de tráfego"],
+    seoDescription: "Auditoria de conta Google Ads com Claude após o AI Max: checklist de configuração, termos, lances e sobreposição, com prompts prontos para usar.",
+    seoKeywords: ["auditoria Google Ads Claude", "checklist AI Max", "prompts Google Ads", "auditar conta Google Ads IA", "termos de pesquisa AI Max"]
+  },
+  {
+    id: "45",
+    slug: "claude-duet-agente-proativo-anthropic-o-que-vem-por-ai",
+    title: "Claude Duet, o agente proativo da Anthropic: o que isso sinaliza para a rotina de uma agência",
+    excerpt: "A Anthropic apresentou o Claude Duet em prévia de pesquisa, restrita a assinantes dos EUA e com lista de espera. O que ele faz e o que dá para aprender com ele agora.",
+    tldr: "O Claude Duet é um agente pessoal da Anthropic, anunciado em 21 e 22 de outubro de 2026, que roda na nuvem, resume o dia e avisa sobre tarefas pendentes. É uma prévia de pesquisa, disponível só para assinantes Pro e Max dos EUA por lista de espera, sem previsão para outros países. Leia como sinal de tendência, não como ferramenta à disposição.",
+    content: `## O que é
+
+O Claude Duet é um agente pessoal da Anthropic, apresentado em 21 e 22 de outubro de 2026 e voltado a profissionais e donos de pequenos negócios. A promessa da empresa é que ele consulta o usuário antes de agir em seu nome.
+
+## O que ele faz, segundo a cobertura
+
+- Roda na nuvem, em uma máquina virtual com navegador próprio, sem depender do seu computador ligado.
+- Cuida de tarefas de trabalho: organizar e-mails, rascunhar respostas, achar faturas em aberto, criar lembretes, preparar folha de pagamento e produzir contratos, apresentações e projeções.
+- Trabalha com milhares de conectores e plugins, incluindo Gmail, Slack, Google Drive, Stripe, Shopify, HubSpot, Canva e Docusign.
+- Envia um resumo da manhã e avisa ao longo do dia sobre o que precisa de atenção.
+
+## O que ele não faz
+
+Ele não monitora de forma contínua; verifica as contas conectadas a cada algumas horas, para poupar o limite da assinatura. Também pode interpretar mal um e-mail ou errar prioridades.
+
+## Salvaguardas
+
+Pode ler dados, criar rascunhos e preparar documentos por conta própria, mas precisa de permissão para enviar mensagens, fazer pagamentos, assinar contratos ou apagar dados. Não negocia valores mobiliários nem transfere dinheiro entre contas. Compras por carteira de pagamento exigem confirmação por transação e usam cartão virtual.
+
+## Disponibilidade: leia com atenção
+
+É uma prévia de pesquisa, com lista de espera, disponível apenas para assinantes Pro e Max dos Estados Unidos. Não há data anunciada para outros países. Portanto, não prometa a clientes nem monte processos dependentes dele.
+
+## O que isso sinaliza para agências
+
+1. **Agentes proativos vão virar padrão.** A rotina deixa de ser "abrir a ferramenta e pedir" e passa a ser "receber o que precisa de atenção".
+2. **Aprovação é o desenho central.** Quem trabalha com verba de cliente vai querer a mesma lógica: ler à vontade, agir só com permissão.
+3. **A integração é o trabalho.** O valor está em conectar e-mail, agenda, CRM, planilhas e plataformas de anúncios com regras claras.
+
+## O que fazer enquanto isso
+
+Monte hoje, com as ferramentas disponíveis, o seu fluxo de resumo diário: leads novos, orçamento gasto, anomalias e pendências, entregues numa rotina agendada. Quando agentes proativos chegarem, você já terá as regras definidas.
+
+## Conclusão
+
+O Duet é uma amostra do que vem. Não é uma ferramenta para planejar em cima agora, mas é um bom guia de como estruturar aprovações e rotinas.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post45-claude-duet-agente-proativo.png",
+    imageAlt: "Capa do artigo sobre o Claude Duet: agente proativo em prévia de pesquisa com resumo da manhã e aprovação humana",
+    category: "Notícias",
+    author: "Paulo Cardoni",
+    date: "2026-10-23",
+    readTime: 5,
+    tags: ["Claude Duet", "Anthropic", "agentes de IA", "agente proativo", "automação", "agências", "aprovação humana", "tendências"],
+    seoDescription: "Claude Duet: o agente proativo da Anthropic em prévia, só para assinantes dos EUA. O que faz, o que não faz e o que sinaliza para a rotina de agências.",
+    seoKeywords: ["Claude Duet", "Anthropic agente pessoal", "agente proativo IA", "Claude Duet Brasil", "agentes de IA para agências"]
+  },
+  {
+    id: "46",
+    slug: "shopify-fall-26-connectors-shop-pay-agentes-sidekick",
+    title: "Shopify Fall '26: conectores para agentes de IA, Shop Pay dentro dos agentes e Sidekick que executa planos",
+    excerpt: "O que a Shopify anunciou em 28 de outubro de 2026 para vender dentro de assistentes de IA e operar a loja por conversa, e o que ainda está em acesso antecipado.",
+    tldr: "A edição Fall '26 da Shopify, de 28 de outubro de 2026, aposta em comércio por agentes: lojistas podem vender dentro de assistentes de IA, o Shop Pay funciona em vários agentes e o Sidekick executa tarefas de várias etapas, com aprovação de um plano. Muitos recursos estão em acesso antecipado ou chegando aos poucos, e dependem de plano e país.",
+    content: `## Vender dentro dos agentes
+
+A Shopify citou ChatGPT, Gemini e Muse como agentes pessoais onde o lojista pode vender. Segundo a cobertura da edição, uma habilidade chamada Shop permite que agentes como ChatGPT e Claude descubram produtos, façam recomendações e finalizem a compra com o Shop Pay. O Shop Pay, com checkout e aprovação da compra, também funciona em outros agentes citados pela cobertura, como Muse, Claude Duet, Grok Bot e Instinct. A compra dentro da busca do Google, incluindo o Modo IA, e do aplicativo Gemini está sendo liberada em países como EUA, Canadá e Austrália.
+
+## Conectores para operar a loja
+
+A cobertura menciona novos conectores para Grok, Gemini, Muse e Microsoft Copilot, que permitem gerenciar produtos, pedidos e estoque a partir dessas ferramentas. As fontes consultadas não trazem uma contagem oficial de conectores, então evite repetir números sem confirmar.
+
+## Sidekick com plano e aprovação
+
+O Sidekick passou a lidar com tarefas de várias etapas, alterações em lote e memória de contexto. A cobertura descreve que um único plano aprovado pode aplicar várias mudanças na loja, como novas descrições para uma coleção inteira, e que as alterações podem ser testadas em consumidores simulados antes de entrarem no ar. Há menção a um limite de 50 alterações preparadas para aprovação por vez.
+
+## Outros destaques
+
+- **Campaign Autopilot:** liberado para todos os lojistas, com orçamento definido e aprovação antes de publicar.
+- **Shopify Protect:** explicações de risco de pedidos em linguagem simples.
+- **Disputas:** IA que monta evidência de entrega no formato exigido pelas bandeiras.
+- **Catálogo:** mais de um bilhão de produtos descobríveis em canais de IA, com verificação de elegibilidade.
+
+## O que fazer como gestor ou agência
+
+1. **Rode a verificação de elegibilidade do Catálogo** nos clientes Shopify. Estar inelegível é, na prática, ficar invisível nesses canais.
+2. **Revise a base de conhecimento para agentes**: prazos de devolução, regiões de entrega, políticas e perguntas frequentes. Políticas vagas não dão nada para o agente repetir.
+3. **Defina quem aprova os planos do Sidekick.** Uma aprovação pode mexer em centenas de produtos.
+4. **Confirme disponibilidade por plano e país** antes de prometer qualquer coisa.
+
+## Conclusão
+
+A Shopify está tratando agentes de IA como um canal de venda de primeira classe. Para quem cuida de mídia e e-commerce, o dado do produto passa a pesar tanto quanto a página: ele decide o que a IA mostra ao comprador.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post46-shopify-fall-26-agentes.png",
+    imageAlt: "Capa do artigo sobre a Shopify Fall '26: loja conectada a agentes de IA, Shop Pay e Sidekick com aprovação de plano",
+    category: "Notícias",
+    author: "Paulo Cardoni",
+    date: "2026-10-30",
+    readTime: 7,
+    tags: ["Shopify", "Fall 26", "comércio por agentes", "Shop Pay", "Sidekick", "Catálogo", "e-commerce", "IA"],
+    seoDescription: "Shopify Fall '26: vender dentro de agentes de IA, Shop Pay em assistentes e Sidekick executando planos com aprovação. O que fazer agora no e-commerce.",
+    seoKeywords: ["Shopify Fall 26", "Shopify agentes de IA", "Shop Pay agentes", "Sidekick Shopify", "comércio por agentes Shopify"]
+  },
+  {
+    id: "47",
+    slug: "comercio-por-agentes-acp-ucp-ap2-explicado-para-lojista",
+    title: "Comércio por agentes explicado para o lojista: ACP, UCP e AP2",
+    excerpt: "Três siglas definem como agentes de IA compram em nome do cliente. O que cada protocolo faz e o que muda para quem vende online.",
+    tldr: "Comércio por agentes é quando uma IA encontra, compara e, com aprovação do comprador, compra por ele. Três protocolos aparecem: ACP (OpenAI e Stripe), UCP (Google com varejistas) e AP2 (Google, para provar o que foi autorizado). O lojista continua sendo o responsável pela venda, e o dado de produto bem feito é a porta de entrada.",
+    content: `## O que é comércio por agentes
+
+É a compra em que um agente de IA encontra, compara e, com a aprovação do comprador, adquire produtos por ele. Segundo uma análise de novembro de 2026, a prática já existe em parte, principalmente para compradores nos EUA, e os agentes ainda exigem revisão humana antes de ações com consequência. A compra totalmente delegada, dentro de limites definidos pelo comprador, é descrita como um estágio posterior.
+
+## As três siglas
+
+**ACP (Agentic Commerce Protocol).** Criado pela OpenAI e pela Stripe e anunciado em 29 de setembro de 2025. É um padrão aberto para compras entre agentes de compradores e empresas, cobrindo carrinhos, pedidos, autenticação e credenciais de pagamento compartilhadas. Em março de 2026 foi estendido para feeds de produtos e promoções. É o caminho para o ChatGPT.
+
+**UCP (Universal Commerce Protocol).** Criado pelo Google com Shopify, Etsy, Wayfair, Target e Walmart e anunciado em 11 de janeiro de 2026. Cobre desde a busca no catálogo até o checkout, a gestão do pedido e o pós-venda. Alimenta o checkout no Modo IA do Google e no Gemini.
+
+**AP2 (Agent Payments Protocol).** Criado pelo Google e anunciado em setembro de 2025, com trabalho de padronização migrando para a FIDO Alliance. Usa "mandatos" assinados para provar o que o comprador aprovou: um mandato de checkout, para os itens e condições acertados, e um mandato de pagamento, para a cobrança no cartão. Funciona em conjunto com o UCP.
+
+## O que muda para o lojista
+
+- **Você continua sendo o comerciante de registro.** A relação com o cliente, o pagamento, a entrega, a troca e o suporte continuam com você.
+- **O canal importa mais que o protocolo.** O ACP leva ao ChatGPT e o UCP ao Google. Plataformas como a Shopify costumam cuidar dos dois.
+- **Dado de produto abre a porta.** Feeds corretos com os campos exigidos são a entrada. Estar no feed torna o produto elegível, mas não garante que ele apareça.
+- **Antifraude pode barrar compras legítimas.** Ferramentas de proteção contra robôs podem sinalizar ou recusar compras feitas por agentes de verdade.
+- **Checkout dentro do chat tem trade-offs.** Algumas análises, ofertas adicionais e programas de fidelidade podem não rodar, e alguns produtos, como assinaturas, podem não ser suportados.
+- **Programas mudam rápido.** A OpenAI retirou a primeira versão do Instant Checkout do ChatGPT em março de 2026, cerca de seis meses após o lançamento.
+
+## Protocolo versus agentes que "usam a loja"
+
+Uma parte relevante das compras por agentes acontece sem protocolo, com agentes que navegam as páginas como uma pessoa. Isso quer dizer que páginas de produto, preço, estoque e checkout precisam ser legíveis e concluíveis por máquina, além de por humanos.
+
+## Checklist rápido
+
+1. Dados de produto completos e consistentes.
+2. Estoque e preço atualizados.
+3. Políticas de troca, frete e prazos específicas e publicadas.
+4. Teste de compra por um agente na sua loja.
+5. Revisão das regras de antifraude para não bloquear compradores legítimos.
+
+## Conclusão
+
+Você não precisa decorar os protocolos. Precisa ter produto, preço, estoque e política em ordem, porque é isso que o agente lê.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post47-comercio-agentes-acp-ucp-ap2.png",
+    imageAlt: "Capa do artigo sobre comércio por agentes: os protocolos ACP, UCP e AP2 e o papel do lojista",
+    category: "Tecnologia",
+    author: "Paulo Cardoni",
+    date: "2026-11-06",
+    readTime: 7,
+    tags: ["comércio por agentes", "ACP", "UCP", "AP2", "e-commerce", "agentes de IA", "Shopify", "pagamentos"],
+    seoDescription: "ACP, UCP e AP2 explicados para o lojista: o que são os protocolos de comércio por agentes de IA e o que fazer para sua loja estar pronta.",
+    seoKeywords: ["comércio por agentes", "ACP UCP AP2", "agentic commerce lojista", "protocolo de compra por IA", "loja pronta para agentes de IA"]
+  },
+  {
+    id: "48",
+    slug: "como-reportar-trafego-ai-max-ao-cliente",
+    title: "Como reportar o tráfego do AI Max ao cliente",
+    excerpt: "Separe o que o Google expandiu sozinho do que o cliente escolheu, usando o parâmetro de rastreamento da correspondência de termos de pesquisa e as mudanças de relatório de novembro.",
+    tldr: "Para explicar o AI Max ao cliente, é preciso rotular a origem do clique. O parâmetro de rastreamento da correspondência de termos de pesquisa, usado com o tipo de correspondência da palavra-chave, mostra quando houve expansão. Guarde esses valores em dimensões personalizadas e no CRM, trate o primeiro mês como linha de base e lembre que o rótulo mostra a origem, não prova resultado incremental.",
+    content: `## O que mudou em novembro
+
+Duas atualizações ajudam na transparência. A primeira é a tela de feeds de páginas do Performance Max, que foi atualizada; a documentação do Google lembra que, com a expansão de URL ligada, os anúncios ainda podem aparecer em qualquer página do domínio da URL final, ou seja, o feed orienta, mas não restringe por completo. A segunda é o parâmetro de rastreamento da correspondência de termos de pesquisa, documentado na ajuda do ValueTrack, que retorna "a" para correspondências do AI Max e funciona junto do parâmetro de tipo de correspondência.
+
+Nenhuma das duas altera cobrança ou lance. Ambas alteram o que você consegue ver e explicar.
+
+## Como separar o tráfego do AI Max
+
+1. **Adicione os dois parâmetros ao modelo de rastreamento**, para que os valores de palavra-chave e de tipo de correspondência cheguem às URLs de destino.
+2. **Identifique a expansão:** ela aparece quando o tipo de correspondência é exata, de frase ou ampla e o tipo de correspondência do termo de pesquisa é "a".
+3. **Teste com um clique ou uma sessão real** para confirmar que os valores chegam ao Analytics.
+4. **Armazene os valores** como dimensões personalizadas e no CRM, se você acompanha leads. Sem armazenamento, o rótulo se perde depois do clique.
+5. **Compare** o tráfego do AI Max com o de palavras-chave em custo, conversões, qualidade do lead e comportamento na página.
+
+## O que documentar para o cliente
+
+- Se a expansão de URL final está ligada e quais exclusões se aplicam. Desligá-la limita a campanha aos URLs do feed e dos grupos de recursos.
+- Comparação entre as páginas de destino reais e as do feed, apontando divergências.
+- Um registro datado de mudanças em feed e configurações.
+- O que a plataforma chama de "Source" nos relatórios do AI Max, em linguagem simples.
+
+## Limites que você deve declarar
+
+- **O rótulo mostra de onde veio o clique, não prova que o clique foi incremental.**
+- Trate o primeiro mês de dados do AI Max como linha de base e compare períodos equivalentes.
+- Diga quando o volume é baixo demais para concluir algo.
+- O suporte a parâmetros varia por tipo de campanha; confirme cada formato antes de montar o gráfico.
+- Para provar valor, rode um experimento de otimização da expansão de URL final com a métrica de sucesso definida de antemão.
+
+## Como o Claude ajuda
+
+Com a planilha de dados e os rótulos, peça: "Separe o tráfego em expansão do AI Max e o de palavras-chave. Compare custo por lead, taxa de conversão e qualidade do lead. Escreva três parágrafos para o cliente, em linguagem simples, dizendo o que melhorou, o que piorou e o que ainda não dá para afirmar."
+
+## Conclusão
+
+Explicar o AI Max é um exercício de transparência. Rotular a origem, guardar o dado e declarar os limites protege a relação com o cliente e a sua credibilidade.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post48-reportar-trafego-ai-max.png",
+    imageAlt: "Capa do artigo sobre como reportar o tráfego do AI Max ao cliente: parâmetros de rastreamento e comparação entre expansão e palavras-chave",
+    category: "Analytics",
+    author: "Paulo Cardoni",
+    date: "2026-11-13",
+    readTime: 7,
+    tags: ["AI Max", "relatório", "Google Ads", "ValueTrack", "Analytics", "transparência", "dimensões personalizadas", "performance"],
+    seoDescription: "Como reportar o tráfego do AI Max ao cliente: separe a expansão do Google com ValueTrack, guarde os rótulos e declare os limites da análise.",
+    seoKeywords: ["reportar AI Max ao cliente", "ValueTrack AI Max", "relatório AI Max", "separar tráfego AI Max", "Google Ads AI Max transparência"]
+  },
+  {
+    id: "49",
+    slug: "catalogo-pronto-para-agentes-de-compra-dado-de-produto-novo-seo",
+    title: "Seu catálogo está pronto para agentes de compra? Dado de produto como o novo SEO",
+    excerpt: "Quando um agente de IA escolhe o que mostrar ao comprador, o dado do produto pesa tanto quanto a página. Um checklist de elegibilidade, atributos, preços e políticas.",
+    tldr: "Agentes de compra usam dados estruturados para decidir quais produtos mostrar. Na Shopify, uma verificação de elegibilidade do Catálogo mostra se a loja qualifica e o que corrigir, e a base de conhecimento para agentes reúne políticas e perguntas frequentes que só valem depois de publicadas. Atributos completos, variantes corretas, preço comparativo exato e políticas específicas são o novo básico.",
+    content: `## Por que o dado virou o SEO dos agentes
+
+Em canais de IA, quem escolhe o produto é um agente que lê dados. Se o dado está incompleto ou incoerente, o produto não aparece, por melhor que seja a página. Uma análise sobre a edição de outono da Shopify resume bem: ser inelegível é, na prática, ficar invisível nesses canais.
+
+## Elegibilidade do Catálogo
+
+Na Shopify, uma tela de elegibilidade do Catálogo, no painel da loja, mostra se o negócio qualifica para o Catálogo e lista o que corrigir. Segundo a cobertura, canais como ChatGPT, Copilot, Meta e Instinct buscam informação de produto no Catálogo. Vale rodar essa verificação em todo cliente da plataforma antes de qualquer campanha ou promessa.
+
+## O que arrumar nos produtos
+
+- **Atributos completos:** material, medidas, cor, compatibilidade, público, uso. Agentes decidem com base nisso.
+- **Variantes corretas:** tamanho, cor e estoque por variante, sem duplicidade.
+- **Preço comparativo exato:** o Catálogo passa o preço "de/por" aos agentes sem configuração, então promoções aparecem como promoções. Isso é bom quando é verdade e um problema quando o "de" está inflado.
+- **Títulos e descrições claros:** diga o que o produto é e para quem serve, sem jargão interno.
+
+## Base de conhecimento para agentes
+
+Na Shopify, em Canais de venda, Agentic, ficam prazos de devolução, regiões de entrega, políticas e perguntas frequentes. A plataforma sugere os fatos a partir da loja, mas os agentes não recebem nada até o lojista publicar. Escreva de forma específica: "contate-nos para detalhes" não dá ao agente nada para repetir. Prefira "devolução em até 7 dias corridos, com frete de retorno por conta da loja".
+
+## Conferência de checkout e rastreamento
+
+Algumas funções estão em acesso antecipado, e a disponibilidade varia por plano e país. Confirme o que está liberado na sua conta antes de planejar. Revise também o antifraude para não barrar compras legítimas feitas por agentes.
+
+## Como o Claude ajuda
+
+Exporte o catálogo em planilha e peça ao Claude:
+
+- "Liste produtos com atributos faltando e proponha o texto de cada um."
+- "Aponte variantes duplicadas e inconsistências de preço."
+- "Reescreva as políticas de troca e frete de forma específica, em até 60 palavras cada, sem prometer nada que a loja não cumpra."
+
+Você revisa e publica. A IA agiliza a limpeza; a decisão sobre o que a loja promete é sua.
+
+## Conclusão
+
+Em comércio por agentes, o catálogo é o seu vendedor. Quem cuida dos dados agora garante presença nos canais onde o comprador cada vez mais pergunta antes de decidir.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post49-catalogo-pronto-agentes-de-compra.png",
+    imageAlt: "Capa do artigo sobre catálogo pronto para agentes de compra: checklist de atributos, variantes, preço comparativo e políticas",
+    category: "SEO",
+    author: "Paulo Cardoni",
+    date: "2026-11-19",
+    readTime: 6,
+    tags: ["catálogo de produtos", "dados de produto", "Shopify Catalog", "agentes de compra", "e-commerce", "SEO", "elegibilidade", "políticas da loja"],
+    seoDescription: "Seu catálogo está pronto para agentes de compra de IA? Checklist de elegibilidade, atributos, preços e políticas para e-commerce em canais de IA.",
+    seoKeywords: ["catálogo pronto para agentes de IA", "dado de produto SEO", "Shopify Catalog elegibilidade", "agentes de compra e-commerce", "base de conhecimento agentic Shopify"]
+  },
+  {
+    id: "50",
+    slug: "mcp-google-workspace-gmail-drive-docs-sheets-agenda-ia",
+    title: "MCP do Google Workspace: Gmail, Drive, Docs, Sheets e Agenda ao alcance da IA",
+    excerpt: "O Google disponibilizou servidores MCP para os principais apps do Workspace. Veja o que dá para fazer, como configurar e quais cuidados de segurança tomar.",
+    tldr: "O Google oferece servidores MCP remotos para Gmail, Drive, Docs, Sheets, Slides, Agenda, Chat, Tarefas e Pessoas, que herdam as permissões do usuário. O Claude está entre os aplicativos suportados. A configuração usa um projeto no Google Cloud e OAuth, e o próprio Google alerta para o risco de injeção de prompt indireta, então revise as ações.",
+    content: `## O que foi anunciado
+
+Em 1º de maio de 2026, o Google anunciou, no Cloud Next, o servidor MCP do Workspace em prévia pública para desenvolvedores, junto de uma interface de linha de comando e integrações remotas. Na documentação atual para desenvolvedores, os produtos como Gmail, Drive, Docs, Sheets, Slides, Agenda, Chat, Tarefas e a API de Pessoas aparecem como disponibilidade geral, cada um com seu próprio servidor. Classroom e Busca Universal seguem em prévia para desenvolvedores. Como o status muda, confira a documentação antes de montar um processo.
+
+## O que isso permite
+
+Com os servidores conectados, a IA pode, dentro das permissões do usuário, ler e redigir e-mails, buscar e enviar arquivos no Drive, consultar horários e gerenciar eventos na Agenda, ler e escrever em planilhas e documentos. Para uma agência, isso significa um relatório de cliente automatizado do começo ao fim: o Claude lê os dados das plataformas, escreve a análise no Docs, atualiza a planilha, gera o rascunho do e-mail e marca a reunião de apresentação.
+
+## Como configurar, em linhas gerais
+
+1. Tenha um projeto no Google Cloud e um aplicativo de IA que seja cliente MCP. O Claude, no Claude.ai e no Claude Desktop, é um dos suportados, em planos Pro, Max, Team e Enterprise.
+2. **Uso pessoal:** há um caminho de configuração rápida no console do Google Cloud, que cria um cliente OAuth para uma única conta, sem verificação do aplicativo.
+3. **Vários usuários ou uso personalizado:** habilite os serviços MCP e as APIs de cada produto, configure a tela de consentimento OAuth e crie o cliente.
+4. O cliente OAuth precisa ter a opção "Usar este cliente para um agente de IA" marcada.
+5. Cada servidor tem um endereço próprio, com transporte HTTP em fluxo contínuo.
+6. Use o endereço recomendado para clientes que suportam aprovações do usuário em formulário.
+
+## Cuidados de segurança
+
+A documentação alerta para o risco de **injeção de prompt indireta**: conteúdo malicioso dentro de um e-mail ou documento pode tentar instruir o agente. As recomendações são filtrar o conteúdo, usar apenas ferramentas confiáveis e revisar todas as ações.
+
+Boas práticas para agência:
+
+- Dê o menor acesso necessário e conecte contas de teste primeiro.
+- Separe contas por cliente, para não misturar dados.
+- Exija aprovação antes de enviar e-mails ou compartilhar arquivos.
+- Sobre aprovações: a documentação cita que aprovações salvas de ferramentas expiram após 90 dias, e que alguns avisos de aprovação só aparecem em inglês.
+
+## Um fluxo de exemplo
+
+"Leia a planilha Semana 1 do cliente X, escreva a análise no documento de relatório, crie um rascunho de e-mail ao cliente com o link e verifique na Agenda um horário na quinta para a apresentação. Não envie nada: me mostre os rascunhos."
+
+## Conclusão
+
+Com o Workspace conectado, o trabalho administrativo da agência encolhe. O ganho é real, e a regra de ouro continua a mesma: a IA prepara, você aprova.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post50-mcp-google-workspace.png",
+    imageAlt: "Capa do artigo sobre o MCP do Google Workspace: Gmail, Drive, Docs, Sheets e Agenda conectados ao Claude com aprovação humana",
+    category: "Automação",
+    author: "Paulo Cardoni",
+    date: "2026-11-25",
+    readTime: 7,
+    tags: ["MCP", "Google Workspace", "Gmail", "Google Drive", "Docs", "Sheets", "Agenda", "automação"],
+    seoDescription: "Servidores MCP do Google Workspace: Gmail, Drive, Docs, Sheets e Agenda conectados ao Claude. Veja como configurar e os cuidados de segurança.",
+    seoKeywords: ["MCP Google Workspace", "Claude Gmail Drive MCP", "conectar Claude ao Google Workspace", "MCP Google Sheets Docs", "automação Google Workspace IA"]
+  },
+  {
+    id: "51",
+    slug: "skills-sobre-mcp-o-que-muda-conectar-meta-google-ads-sheets-claude",
+    title: "Skills sobre MCP: o que muda quando você conecta Meta, Google Ads ou Planilhas ao Claude",
+    excerpt: "Em 24 de novembro de 2026, a Anthropic anunciou que servidores MCP podem trazer seus próprios guias de uso. O que isso muda para quem conecta ferramentas de mídia ao Claude.",
+    tldr: "Em 24 de novembro de 2026, a Anthropic anunciou três novidades do MCP: skills sobre MCP (beta público), tarefas em segundo plano e elicitação. Com as skills, o servidor traz instruções de como usar suas ferramentas, e o Claude as carrega só quando precisa. Conectar um servidor passa a ser uma decisão sobre comportamento do agente, não só sobre acesso.",
+    content: `## O anúncio
+
+Dois anos depois de apresentar o Model Context Protocol, a Anthropic anunciou, em 24 de novembro de 2026, novas capacidades para ele. A primeira é **skills sobre MCP**, em beta público: os servidores MCP podem entregar orientações escritas, como boas práticas, fluxos passo a passo ou manuais, junto das ferramentas. O Claude carrega a skill apenas quando precisa, o que poupa contexto. As skills são atualizadas com o servidor, então o usuário não instala nada à parte.
+
+As demais novidades, tarefas em segundo plano e elicitação, são tema do próximo artigo desta série.
+
+## O que muda na prática
+
+Antes, um servidor expunha ferramentas e o agente tentava descobrir sozinho a melhor forma de usá-las. Agora o criador da ferramenta pode dizer: "para gerar um relatório, siga estes passos; para alterar orçamento, peça confirmação; estes são os erros comuns". Quem sabe usar a ferramenta passa a ensinar o agente.
+
+Para o gestor de tráfego, o efeito esperado é mais consistência: menos tentativa e erro ao conectar um servidor de mídia, planilha ou CRM, e menos prompt gigante escrito por você para explicar cada ferramenta.
+
+## Quem já adota
+
+A cobertura cita Shopify, HubSpot, Atlassian e Carta entre os primeiros a usar skills. A Anthropic informa que as skills ficam ativadas por padrão nos planos Pro, Max e Ultra, disponíveis para o Team quando o administrador habilita, e em breve para o Enterprise. Por fazerem parte da especificação aberta do MCP, outros clientes compatíveis também podem suportar.
+
+## O ponto de atenção: segurança
+
+Uma skill é instrução de terceiros carregada no contexto de trabalho do agente. O artigo que descreve a novidade recomenda tratar a conexão de um servidor como decisão sobre comportamento, não apenas sobre acesso. Na prática:
+
+1. **Leia as skills** de um servidor antes de liberar para toda a equipe.
+2. **Revise permissões e skills juntas.** Um servidor com acesso de escrita e instruções amplas merece cuidado redobrado.
+3. **Prefira servidores oficiais** de plataformas e fornecedores conhecidos.
+4. **Teste em conta de baixo risco** antes de conectar contas de clientes.
+5. **Registre quem aprovou** cada conexão e quando.
+
+## O que você pode fazer agora
+
+- Liste os servidores MCP que a agência usa e quais já oferecem skills.
+- Para fluxos recorrentes, como relatório semanal e auditoria, escreva as suas próprias instruções de uso e mantenha-as versionadas.
+- Defina uma regra interna: nenhum servidor novo vai para contas de clientes sem revisão.
+
+## Conclusão
+
+Skills sobre MCP aproximam a ferramenta do agente que a usa. O ganho é consistência; o cuidado é revisar o que se está ensinando ao agente.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post51-skills-sobre-mcp.png",
+    imageAlt: "Capa do artigo sobre skills sobre MCP: servidor entregando ferramentas e guias de uso ao Claude",
+    category: "Tecnologia",
+    author: "Paulo Cardoni",
+    date: "2026-11-26",
+    readTime: 6,
+    tags: ["MCP", "skills", "Anthropic", "Claude", "Model Context Protocol", "agentes", "Google Ads", "Meta Ads"],
+    seoDescription: "Skills sobre MCP: o que muda quando servidores trazem seus próprios guias para o Claude, e como conectar Meta, Google Ads e Planilhas com segurança.",
+    seoKeywords: ["skills sobre MCP", "Anthropic MCP novidades", "Claude MCP skills", "conectar Meta Ads ao Claude", "segurança MCP agência"]
+  },
+  {
+    id: "52",
+    slug: "mcp-tasks-elicitation-agentes-relatorio-em-segundo-plano-aprovacao",
+    title: "Tasks e Elicitation: agentes de relatório que rodam em segundo plano e pedem aprovação antes de mexer em verba",
+    excerpt: "Duas capacidades do MCP, agora disponíveis em geral, permitem tarefas longas em segundo plano e confirmações dentro da ferramenta. O que isso significa para quem usa agentes com verba de cliente.",
+    tldr: "Tasks permitem que servidores MCP executem operações lentas em segundo plano, enquanto o Claude continua trabalhando e recupera o resultado depois. Elicitation permite que o servidor pause no meio e peça aprovação ou dados por formulário ou link. A confirmação passa a ser imposta dentro da ferramenta, não apenas pedida pelo agente, o que é ideal para ações com dinheiro.",
+    content: `## Duas capacidades, ambas em disponibilidade geral
+
+No anúncio de 24 de novembro de 2026, a Anthropic apresentou **Tasks** e **Elicitation** como capacidades do MCP em disponibilidade geral. Estão disponíveis nos planos Pro, Max e Ultra, com liberação gradual para Team e Enterprise. Ambas fazem parte da especificação aberta do MCP, então outros clientes compatíveis podem suportá-las, e cada cliente precisa implementar a extensão antes de usá-la.
+
+## Tasks: trabalho em segundo plano
+
+Com Tasks, um servidor pode executar operações demoradas, ou até ciclos completos de um agente, em segundo plano. O Claude segue com outras tarefas e busca o resultado quando ficar pronto. Um exemplo citado é o uso para pesquisa aprofundada de contas e contatos.
+
+**Na agência:** um agente que baixa dados de várias contas, consolida e monta o relatório não precisa travar a sua conversa por minutos. Você continua trabalhando e recebe o resultado depois.
+
+## Elicitation: aprovação no meio do caminho
+
+Com Elicitation, o servidor pode pausar uma chamada para pedir informação ou aprovação por formulário ou link, e retomar quando o usuário responde. Exemplos de uso citados: um serviço de banco de dados confirmando custos antes de criar um projeto pago e pedindo aprovação antes de SQL destrutivo, uma plataforma de hospedagem pedindo confirmação antes de remover um serviço, e um repositório exigindo que o usuário digite o nome antes de o agente apagá-lo.
+
+**Na agência:** o servidor de anúncios pode exigir sua confirmação antes de alterar orçamento, pausar campanha ou publicar anúncio.
+
+## Por que isso é importante
+
+A diferença é onde a regra mora. Pedir "confirme antes de gastar" no prompt depende de o agente lembrar. Na elicitação, a confirmação é imposta dentro da ferramenta. Para quem lida com verba de cliente, é uma camada de segurança bem mais confiável.
+
+## Como desenhar um agente de relatório com isso
+
+1. **Leitura livre:** o agente puxa dados e monta o relatório em segundo plano.
+2. **Rascunho como saída:** o resultado é um documento, não uma ação.
+3. **Ação com aprovação:** qualquer mudança em orçamento, lance ou status passa por uma confirmação com o valor e o motivo à vista.
+4. **Registro:** cada aprovação fica guardada com data e responsável.
+
+## Cuidados
+
+- Verifique se o servidor que você usa implementa elicitação para as ações de risco; nem todos implementam.
+- Não aprove no automático. Leia o que está sendo confirmado.
+- Mantenha contas de teste para validar o fluxo antes de usar em clientes.
+
+## Conclusão
+
+Segundo plano e aprovação dentro da ferramenta mudam o jeito de delegar. O agente faz o trabalho pesado; o gestor continua dono da decisão sobre dinheiro.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post52-mcp-tasks-elicitation.png",
+    imageAlt: "Capa do artigo sobre Tasks e Elicitation do MCP: agente em segundo plano pausando para aprovação antes de alterar orçamento",
+    category: "Automação",
+    author: "Paulo Cardoni",
+    date: "2026-11-30",
+    readTime: 6,
+    tags: ["MCP", "Tasks", "Elicitation", "agentes de IA", "aprovação humana", "Claude", "segurança", "automação de relatórios"],
+    seoDescription: "Tasks e Elicitation do MCP: agentes que rodam relatórios em segundo plano e pedem aprovação antes de mexer em verba. Veja como desenhar o fluxo.",
+    seoKeywords: ["MCP Tasks Elicitation", "agente em segundo plano Claude", "aprovação antes de gastar verba IA", "agente de relatório MCP", "Claude agentes aprovação humana"]
+  },
+  {
+    id: "53",
+    slug: "posmortem-black-friday-com-ia-o-que-meta-e-google-mostraram",
+    title: "Pós-mortem da Black Friday com IA: como ler o que as campanhas de Meta e Google realmente mostraram",
+    excerpt: "A Black Friday foi em 27 de novembro. Um método e um modelo de prompt para analisar os dados de campanha em dezembro, sem tirar conclusões apressadas.",
+    tldr: "Depois da Black Friday, a análise útil compara com uma linha de base, separa criativos, públicos e ofertas, e respeita o atraso de atribuição. O Claude acelera a leitura das planilhas e a escrita do resumo, mas as conclusões precisam de cautela: poucos dias, volume sazonal e promoções distorcem qualquer leitura.",
+    content: `## O contexto
+
+A Black Friday de 2026 caiu em 27 de novembro, e a Cyber Monday veio na segunda seguinte. Em dezembro, a pergunta do cliente é simples: o que funcionou, o que não funcionou e o que fazemos agora. A resposta exige método, porque período promocional distorce qualquer métrica.
+
+## Antes de abrir os números
+
+1. **Defina a janela:** pré-lançamento, Black Friday, fim de semana, Cyber Monday e pós-evento. Analise cada uma separada.
+2. **Defina a linha de base:** as quatro semanas anteriores à promoção e, se houver, o mesmo período do ano anterior.
+3. **Escolha as métricas de decisão:** receita, investimento, retorno sobre o investimento total, custo por aquisição, novos clientes, ticket médio e margem, se o cliente informar.
+4. **Combine o critério de sucesso** com o cliente antes de calcular.
+
+## Dados para reunir
+
+- Relatórios por campanha e conjunto de anúncios, de Meta e Google.
+- Desempenho por criativo, incluindo taxa de gancho e retenção em vídeo.
+- Dados de pedidos da loja ou do CRM, para conferir com o que as plataformas informam.
+- Lista das ofertas, cupons, frete e datas de cada ação.
+
+## Cuidados com a leitura
+
+- **Atribuição atrasa.** Conversões ainda podem ser registradas dias depois; compare de novo em uma ou duas semanas.
+- **Plataforma versus loja.** Compare o total de receita das plataformas com a da loja e explique a diferença.
+- **Oferta pesa mais que mídia.** Um bom resultado pode ser a promoção, não a campanha.
+- **Poucos dias, muito ruído.** Evite concluir sobre um criativo com amostra pequena.
+- **Canibalização.** Remarketing e busca de marca podem colher o que outros canais plantaram.
+
+## Modelo de prompt
+
+"Estou enviando as planilhas de Meta, Google e pedidos da loja da Black Friday de [cliente], com a linha de base das quatro semanas anteriores. Faça: 1) tabela comparando cada janela com a linha de base em investimento, receita, custo por aquisição e retorno; 2) os cinco criativos que mais contribuíram e os cinco que mais gastaram sem resultado; 3) diferenças entre o que as plataformas informam e os pedidos da loja; 4) três hipóteses para o que explica os resultados, indicando que dado confirmaria cada uma; 5) o que ainda não dá para concluir. Não invente números e diga quando faltar dado."
+
+## Do pós-mortem ao plano
+
+Transforme a análise em três decisões: o que escalar, o que pausar e o que testar em dezembro e janeiro. Registre as hipóteses e o dado que vai confirmá-las.
+
+## Como apresentar ao cliente
+
+Uma página, em linguagem simples: resultado do período, o que explica, o que não sabemos ainda, e o plano para as próximas semanas. Evite prometer que o resultado se repete.
+
+## Conclusão
+
+Um pós-mortem bem feito vale mais do que o relatório de resultados: ele diz o que repetir e o que cortar. A IA acelera a leitura, e o seu critério impede conclusões que os dados ainda não sustentam.
+
+---
+
+*Quer aprender a montar fluxos assim com o Claude, sem programar? Entre na [lista VIP do Claude na Prática 2.0](https://formacaoagentica.com.br/#pricing) e seja avisado primeiro.*
+    `,
+    imageUrl: "/blog-images/post53-posmortem-black-friday-ia.png",
+    imageAlt: "Capa do artigo sobre o pós-mortem da Black Friday com IA: janelas de análise, linha de base e modelo de prompt",
+    category: "Analytics",
+    author: "Paulo Cardoni",
+    date: "2026-12-02",
+    readTime: 8,
+    tags: ["Black Friday", "pós-mortem", "análise de campanhas", "Meta Ads", "Google Ads", "Claude", "prompts", "relatório"],
+    seoDescription: "Pós-mortem da Black Friday com IA: método, cuidados de leitura e modelo de prompt para analisar campanhas de Meta e Google sem conclusões apressadas.",
+    seoKeywords: ["pós-mortem Black Friday", "análise Black Friday Meta Google", "prompt análise de campanhas", "Black Friday 2026 resultados campanhas", "relatório pós Black Friday IA"]
   }
 ];
 
