@@ -33,7 +33,7 @@ export default function BlogPost() {
       
       const ogImage = document.querySelector('meta[property="og:image"]');
       if (ogImage) {
-        ogImage.setAttribute('content', post.imageUrl);
+        ogImage.setAttribute('content', /^https?:\/\//.test(post.imageUrl) ? post.imageUrl : `https://formacaoagentica.com.br${post.imageUrl.startsWith('/') ? '' : '/'}${post.imageUrl}`);
       }
       
       // Scroll to top
@@ -321,7 +321,7 @@ export default function BlogPost() {
               <a href="https://x.com/IA_para_GDT" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors">
                 <Twitter size={24} />
               </a>
-              <a href="https://www.instagram.com/claudecodegtt/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors">
+              <a href="https://www.instagram.com/formacaoagentica/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors">
                 <Instagram size={24} />
               </a>
               <a href="https://www.tiktok.com/@claudecodegtt" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors">

@@ -1,4 +1,4 @@
-﻿import { CheckCircle } from "lucide-react";
+import { CheckCircle } from "lucide-react";
 
 export default function ForWhom() {
   const items = [
@@ -31,7 +31,7 @@ export default function ForWhom() {
         </div>
         <div className="text-center p-4 rounded-lg bg-orange-500/10 border border-orange-500/20">
           <p className="text-sm sm:text-base text-gray-300">
-            <span className="text-white font-semibold">Requisito mínimo:</span> ter experiência prática com Google Ads ou Meta Ads. Você não precisa saber programar.
+            <span className="text-white font-semibold">Requisito mínimo:</span> ter experiência prática com Google Ads ou Meta Ads. Você não precisa saber programar nem ter usado o Claude antes.
           </p>
         </div>
       </div>

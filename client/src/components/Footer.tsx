@@ -1,4 +1,4 @@
-import { Twitter, Instagram, Music } from 'lucide-react';
+import { Twitter, Instagram, Music, Youtube } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -10,10 +10,10 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <h3 className="text-xl font-bold mb-2" style={{ fontFamily: "'Poppins', sans-serif" }}>
-              Automação <span className="text-orange-400">Claude Code</span>
+              Formação <span className="text-orange-400">Agêntica</span>
             </h3>
             <p className="text-gray-400 text-sm">
-              A primeira formação em Inteligência Agêntica para Gestores de Performance no Brasil.
+              IA aplicada ao tráfego pago e à operação de agências. Em breve: Claude na Prática 2.0.
             </p>
           </div>
 
@@ -27,12 +27,12 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-400 hover:text-orange-400 transition-colors">
+                <a href="/politica-de-privacidade" className="text-gray-400 hover:text-orange-400 transition-colors">
                   Política de Privacidade
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-400 hover:text-orange-400 transition-colors">
+                <a href="/termos-de-uso" className="text-gray-400 hover:text-orange-400 transition-colors">
                   Termos de Uso
                 </a>
               </li>
@@ -58,18 +58,19 @@ export default function Footer() {
 
         <div className="border-t border-gray-800 pt-8">
           <div className="flex justify-center gap-6 mb-6">
-            <a href="https://x.com/IA_para_GDT" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors">
-              <Twitter size={24} />
-            </a>
-            <a href="https://www.instagram.com/claudecodegtt/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors">
-              <Instagram size={24} />
-            </a>
-            <a href="https://www.tiktok.com/@claudecodegtt" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors">
-              <Music size={24} />
-            </a>
+            {[
+              { href: "https://www.instagram.com/formacaoagentica/", label: "Instagram da Formação Agêntica", Icon: Instagram },
+              { href: "https://www.tiktok.com/@claudecodegtt", label: "TikTok da Formação Agêntica", Icon: Music },
+              { href: "https://x.com/IA_para_GDT", label: "X (Twitter) da Formação Agêntica", Icon: Twitter },
+              { href: "https://www.youtube.com/channel/UCKPUGondlCX33htFTAP-vrw", label: "YouTube da Formação Agêntica", Icon: Youtube },
+            ].map(({ href, label, Icon }) => (
+              <a key={href} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label} className="text-gray-400 hover:text-orange-400 transition-colors p-2 -m-2">
+                <Icon size={26} />
+              </a>
+            ))}
           </div>
           <p className="text-gray-500 text-sm text-center">
-            Copyright © {currentYear} Automação com Claude Code. Todos os direitos reservados.
+            Copyright © {currentYear} Formação Agêntica. Todos os direitos reservados.
           </p>
         </div>
       </div>

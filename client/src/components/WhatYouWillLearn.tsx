@@ -2,28 +2,28 @@ import { CheckCircle2, Mail } from "lucide-react";
 
 const learnings = [
   {
-    title: "Relatórios automáticos em minutos",
-    description: "O que você faz em 3 horas no Excel, o Claude faz em 3 minutos. Dashboards de performance prontos para o cliente sem tocar numa planilha."
+    title: "Claude como analista de cada cliente",
+    description: "Projetos com memória e contexto de cada conta, pesquisa de mercado e concorrentes com fontes, e calculadoras de CPA e ROAS prontas para usar."
   },
   {
-    title: "Campanhas no piloto automático",
-    description: "Pausas, ajustes de lance e duplicações sem abrir o Ads Manager. Use MCP conectado direto nas APIs do Google e Meta."
+    title: "Meta Ads, Google Ads e GA4 por conversa",
+    description: "Conecte suas contas com segurança e peça diagnósticos de campanhas, termos de pesquisa e conversões sem abrir cinco painéis."
   },
   {
-    title: "Páginas e ferramentas sem dev",
-    description: "Crie landing pages, scripts e ferramentas internas com Claude Code. Sem contratar ninguém, sem esperar dias de aprovação."
+    title: "Rotina de tráfego em minutos",
+    description: "Relatório semanal, diagnóstico de queda de CPA, variações de copy e plano de mídia — o trabalho repetitivo da semana resolvido em minutos."
   },
   {
-    title: "Auditoria de contas com IA",
-    description: "Detecte automaticamente onde o orçamento está vazando — palavras-chave ineficientes, lances fora de meta, públicos saturados."
+    title: "Propostas e apresentações sem sair do Claude",
+    description: "Docs, Slides e Design para montar a proposta e a apresentação ao cliente, com a sua cara e sem horas de formatação."
   },
   {
-    title: "Agentes rodando 24/7 na nuvem",
-    description: "Suba seus agentes em VPS e deixe a automação rodando mesmo com o computador desligado. Operação sem parar."
+    title: "Claude Code sem medo",
+    description: "Instale, entenda o terminal só no que precisa e crie suas primeiras skills e pastas de cliente com memória própria."
   },
   {
-    title: "Planejamento e organização com IA",
-    description: "Monte planos de mídia, priorize tarefas e organize a operação da agência com agentes que entendem o contexto do seu negócio."
+    title: "Automação e agentes",
+    description: "Tarefas agendadas, alertas de campanha, atendimento no WhatsApp e um agente de relatórios que roda sozinho — com você no controle."
   },
 ];
 
@@ -41,7 +41,7 @@ export default function WhatYouWillLearn() {
             O que você vai <span className="text-orange-400">conseguir fazer</span>
           </h2>
           <p className="text-sm sm:text-base text-gray-400 max-w-2xl mx-auto">
-            Não é lista de aulas. É o que muda na sua rotina na semana que você começar.
+            Não é lista de aulas. É o que muda na sua rotina na semana que você começar — e, no fim, quais serviços de IA você pode vender aos seus clientes.
           </p>
         </div>
 
@@ -67,7 +67,7 @@ export default function WhatYouWillLearn() {
             <Mail className="h-4 w-4" />
             QUERO ENTRAR NA LISTA VIP
           </button>
-          <p className="text-xs text-gray-500 mt-2">Volume 2 em breve — seja avisado primeiro</p>
+          <p className="text-xs text-gray-500 mt-2">Claude na Prática 2.0 em breve — seja avisado primeiro</p>
         </div>
       </div>
     </section>

@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": ["/assets/*", "/blog-images/*", "/__manus__/*", "/*.png", "/*.jpg", "/*.webp", "/*.svg", "/*.ico", "/sitemap.xml", "/robots.txt", "/llms.txt", "/posts-meta.json"]
+}

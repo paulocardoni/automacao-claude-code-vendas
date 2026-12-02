@@ -319,7 +319,7 @@ export default function Home() {
           <div className="border-t neon-border pt-6 sm:pt-8">
             <div className="flex justify-center gap-6 mb-6">
               <a href="https://x.com/IA_para_GDT" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors"><Twitter size={24} /></a>
-              <a href="https://www.instagram.com/claudecodegtt/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors"><Instagram size={24} /></a>
+              <a href="https://www.instagram.com/formacaoagentica/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors"><Instagram size={24} /></a>
               <a href="https://www.tiktok.com/@claudecodegtt" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors"><Music size={24} /></a>
             </div>
             <p className="text-center text-muted-foreground text-xs sm:text-sm">&copy; 2026 Formação Agêntica. Todos os direitos reservados.</p>

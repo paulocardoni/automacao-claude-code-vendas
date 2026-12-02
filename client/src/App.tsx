@@ -2,11 +2,14 @@ import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
+import { lazy, Suspense } from "react";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
-import BlogHome from "./pages_blog/Home";
-import BlogPost from "./pages_blog/BlogPost";
+const BlogHome = lazy(() => import("./pages_blog/Home"));
+const BlogPost = lazy(() => import("./pages_blog/BlogPost"));
+import Privacidade from "./pages/Privacidade";
+import Termos from "./pages/Termos";
 
 
 function Router() {
@@ -15,6 +18,8 @@ function Router() {
       <Route path={"/"} component={Home} />
       <Route path={"/blog"} component={BlogHome} />
       <Route path={"/blog/:slug"} component={BlogPost} />
+      <Route path={"/politica-de-privacidade"} component={Privacidade} />
+      <Route path={"/termos-de-uso"} component={Termos} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
@@ -30,7 +35,9 @@ function App() {
       >
         <TooltipProvider>
           <Toaster />
-          <Router />
+          <Suspense fallback={<div className="min-h-screen bg-background" />}>
+            <Router />
+          </Suspense>
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>

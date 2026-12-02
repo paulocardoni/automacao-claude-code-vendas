@@ -1,10 +1,8 @@
-import { jsxLocPlugin } from "@builder.io/vite-plugin-jsx-loc";
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 import fs from "node:fs";
 import path from "node:path";
 import { defineConfig, type Plugin, type ViteDevServer } from "vite";
-import { vitePluginManusRuntime } from "vite-plugin-manus-runtime";
 
 // =============================================================================
 // Manus Debug Collector - Vite Plugin
@@ -203,7 +201,9 @@ function vitePluginStorageProxy(): Plugin {
   };
 }
 
-const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector(), vitePluginStorageProxy()];
+// Em produção só react + tailwind: os plugins de debug/runtime do Manus inflavam o HTML (~370 KB) e o JS.
+const isDev = process.env.NODE_ENV !== "production";
+const plugins = [react(), tailwindcss(), ...(isDev ? [vitePluginManusDebugCollector(), vitePluginStorageProxy()] : [])];
 
 export default defineConfig({
   plugins,

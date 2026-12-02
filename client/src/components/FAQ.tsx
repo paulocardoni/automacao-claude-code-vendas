@@ -8,38 +8,38 @@ import {
 const faqs = [
   {
     id: "1",
-    question: "O curso ainda está disponível para compra?",
-    answer: "As vagas do Volume 1 foram preenchidas e o carrinho está fechado. O Volume 2 está em desenvolvimento com conteúdo ainda mais avançado. Entre na lista VIP para ser avisado em primeira mão quando abrir.",
+    question: "O curso já está disponível para compra?",
+    answer: "Ainda não. O Claude na Prática 2.0 está em produção. Entre na lista VIP para ser avisado em primeira mão e receber condições exclusivas antes da abertura ao público.",
   },
   {
     id: "2",
-    question: "Qual a diferença entre o Volume 1 e o Volume 2?",
-    answer: "O Volume 1 cobre os fundamentos da automação com Claude Code para gestores de tráfego — relatórios, campanhas e análises. O Volume 2 será uma formação avançada focada em sistemas multiagentes, integração com MCPs e construção de ecossistemas de automação completos para agências.",
+    question: "O que é o Claude na Prática 2.0?",
+    answer: "Um curso prático em aulas curtas, com tela real, para gestores de tráfego usarem o Claude no trabalho de verdade: análise de contas e campanhas, relatórios, propostas, Claude Code, automações e agentes, e como transformar isso em serviços de IA para vender.",
   },
   {
     id: "3",
-    question: "Preciso ter feito o Volume 1 para fazer o Volume 2?",
-    answer: "Recomendamos, mas não é obrigatório. O Volume 2 terá módulos introdutórios que permitem a gestores experientes iniciarem diretamente. Detalhes serão divulgados para quem está na lista VIP.",
+    question: "Preciso saber programar para fazer o curso?",
+    answer: "Não. O curso foi criado por um gestor de tráfego, para gestores de tráfego. Você aprende cada ferramenta do zero, no ritmo da prática — se sabe abrir um terminal e copiar um texto, consegue.",
   },
   {
     id: "4",
-    question: "Preciso saber programar para fazer o curso?",
-    answer: "Não. Este curso foi criado por um gestor de tráfego, para gestores de tráfego. Você recebe os comandos prontos e aprende a usar o Claude Code do zero — se sabe abrir um terminal e copiar um texto, consegue.",
+    question: "Já preciso ter usado o Claude antes?",
+    answer: "Não. O curso começa do básico e avança por etapas. O requisito é ter alguma experiência prática com Google Ads ou Meta Ads.",
   },
   {
     id: "5",
-    question: "Qual o prazo para lançar o Volume 2?",
-    answer: "Ainda não temos uma data definida. Quem está na lista VIP será avisado em primeira mão e terá acesso a condições exclusivas de lançamento antes da abertura ao público geral.",
+    question: "Qual o prazo para lançar?",
+    answer: "Ainda não há data definida. Quem está na lista VIP será avisado em primeira mão e terá condições exclusivas de lançamento antes da abertura ao público geral.",
   },
   {
     id: "6",
-    question: "Já tenho o Volume 1. Como acesso?",
-    answer: "Acesse sua conta na Hotmart com o email usado na compra. Seu acesso ao Volume 1 é vitalício — sem prazo de expiração.",
+    question: "Como entrar na lista VIP?",
+    answer: "Basta preencher o formulário com seu nome e e-mail (o WhatsApp é opcional) nesta página. Você será avisado assim que o Claude na Prática 2.0 abrir, e pode sair da lista quando quiser.",
   },
   {
     id: "7",
-    question: "Como entrar na lista VIP?",
-    answer: "Basta preencher o formulário com seu nome e email nesta página. Você receberá um email de confirmação e será avisado assim que o Volume 2 abrir — com condições exclusivas para quem está na lista.",
+    question: "Como falo com vocês?",
+    answer: "Pelo Instagram, TikTok, X ou YouTube da Formação Agêntica — os links estão no rodapé da página.",
   },
 ];
 

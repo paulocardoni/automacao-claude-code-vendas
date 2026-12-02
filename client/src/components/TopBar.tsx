@@ -10,9 +10,9 @@ export default function TopBar() {
         onClick={handleScroll}
         className="inline-flex items-center gap-2 font-semibold text-xs sm:text-sm hover:opacity-90 transition-opacity"
       >
-        <span>🚀</span>
+        <span aria-hidden="true">🚀</span>
         <span>
-          <span className="font-bold">Volume 2 chegando</span>
+          <span className="font-bold">Claude na Prática 2.0 chegando</span>
           <span className="hidden sm:inline"> — Entre na lista VIP e seja o primeiro a saber</span>
         </span>
         <span className="bg-white text-orange-600 font-bold text-xs px-2 py-0.5 rounded-full ml-1">
