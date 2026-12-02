@@ -126,15 +126,15 @@ export default function LeadForm({
       <Button
         type="submit"
         disabled={status === "loading"}
-        className="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 rounded-lg"
+        className="w-full bg-orange-700 hover:bg-orange-800 text-white font-bold py-3 rounded-lg"
       >
         <Zap className="mr-2 h-4 w-4" />
         {status === "loading" ? "ENVIANDO..." : buttonLabel}
       </Button>
-      <p className="text-xs text-gray-500 text-center">{note}</p>
+      <p className="text-xs text-gray-300 text-center">{note}</p>
       <p className="text-[11px] text-gray-600 text-center">
         Ao enviar, você concorda com a{" "}
-        <a href="/politica-de-privacidade" className="underline hover:text-orange-400">
+        <a href="/politica-de-privacidade" className="underline text-gray-200 hover:text-orange-400">
           Política de Privacidade
         </a>
         .

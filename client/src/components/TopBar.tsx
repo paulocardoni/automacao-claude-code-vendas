@@ -15,7 +15,7 @@ export default function TopBar() {
           <span className="font-bold">Claude na Prática 2.0 chegando</span>
           <span className="hidden sm:inline"> — Entre na lista VIP e seja o primeiro a saber</span>
         </span>
-        <span className="bg-white text-orange-600 font-bold text-xs px-2 py-0.5 rounded-full ml-1">
+        <span className="bg-white text-orange-700 font-bold text-xs px-2 py-0.5 rounded-full ml-1">
           QUERO SABER →
         </span>
       </button>
