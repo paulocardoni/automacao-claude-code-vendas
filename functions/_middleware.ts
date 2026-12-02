@@ -14,6 +14,7 @@ const STATIC: Record<string, { title: string; description: string; image: string
     description: "Tutoriais, novidades e estratégias sobre IA, Claude, MCP e automação para gestores de tráfego, marketing digital e agências.",
     image: `${BASE}/og-blog.png`,
   },
+  "/kit-relatorio": { title: "Kit: relatório do cliente em 10 minutos | Formação Agêntica", description: "Kit para lista VIP: roteiro de relatório e auditoria de contas com o Claude.", image: `${BASE}/og-image.png`, noindex: true },
   "/politica-de-privacidade": { title: "Política de Privacidade | Formação Agêntica", description: "Como a Formação Agêntica trata dados pessoais, conforme a LGPD.", image: `${BASE}/og-image.png` },
   "/termos-de-uso": { title: "Termos de Uso | Formação Agêntica", description: "Termos de uso do site da Formação Agêntica.", image: `${BASE}/og-image.png` },
 };
@@ -27,7 +28,7 @@ export const onRequest: PagesFunction = async (ctx) => {
 
   let meta = STATIC[path];
   let status = 200;
-  let noindex = false;
+  let noindex = !!STATIC[path]?.noindex;
 
   if (!meta && path.startsWith("/blog/")) {
     const slug = decodeURIComponent(path.slice(6));

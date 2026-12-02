@@ -10,6 +10,7 @@ const BlogHome = lazy(() => import("./pages_blog/Home"));
 const BlogPost = lazy(() => import("./pages_blog/BlogPost"));
 const Privacidade = lazy(() => import("./pages/Privacidade"));
 const Termos = lazy(() => import("./pages/Termos"));
+const KitRelatorio = lazy(() => import("./pages/KitRelatorio"));
 
 
 function Router() {
@@ -20,6 +21,7 @@ function Router() {
       <Route path={"/blog/:slug"} component={BlogPost} />
       <Route path={"/politica-de-privacidade"} component={Privacidade} />
       <Route path={"/termos-de-uso"} component={Termos} />
+      <Route path={"/kit-relatorio"} component={KitRelatorio} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />

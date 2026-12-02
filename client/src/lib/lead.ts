@@ -7,6 +7,8 @@ export type LeadInput = {
   whatsapp: string;
   source: string; // onde o cadastro aconteceu (ex.: "home-hero", "home-lista")
   website?: string; // campo isca anti-robô: deve ficar vazio
+  variant?: string; // versão do teste A/B (A ou B)
+  qualification?: string; // resposta da pergunta de qualificação
 };
 
 const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"] as const;
@@ -60,6 +62,8 @@ export async function submitLead(input: LeadInput): Promise<{ ok: boolean; messa
       page: window.location.pathname,
       referrer: document.referrer ? document.referrer.slice(0, 200) : "",
       website: input.website || "",
+      variant: input.variant || "",
+      qualification: input.qualification || "",
       ...utms,
     }),
   });
@@ -81,8 +85,8 @@ export async function submitLead(input: LeadInput): Promise<{ ok: boolean; messa
       fbq?: (...args: unknown[]) => void;
       gtag?: (...args: unknown[]) => void;
     };
-    w.fbq?.("track", "Lead", { content_name: "Lista VIP Claude na Prática 2.0", content_category: input.source });
-    w.gtag?.("event", "generate_lead", { event_category: "lista_vip", event_label: input.source });
+    w.fbq?.("track", "Lead", { content_name: "Lista VIP Claude na Prática 2.0", content_category: input.source, variante: input.variant });
+    w.gtag?.("event", "generate_lead", { event_category: "lista_vip", event_label: input.source, variante: input.variant, qualificacao: input.qualification });
   } catch {
     /* evento de métrica nunca deve quebrar o cadastro */
   }

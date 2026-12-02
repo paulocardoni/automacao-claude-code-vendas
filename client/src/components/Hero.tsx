@@ -1,5 +1,23 @@
 import { Lock, Zap, Mail, CheckCircle2 } from "lucide-react";
 import LeadForm from "@/components/LeadForm";
+import { useVariant } from "@/lib/variant";
+
+const COPY = {
+  A: {
+    h1: (<>Relatório do cliente pronto em <span className="text-orange-400">10 minutos</span>, sem abrir 4 abas</>),
+    sub: "Receba grátis o Kit com o roteiro de relatório e auditoria de conta com o Claude, e entre na lista VIP do Claude na Prática 2.0.",
+    box: "Receba o Kit grátis e entre na lista VIP",
+    button: "QUERO O KIT E ENTRAR NA LISTA",
+    note: "Você recebe o Kit na hora e é avisado primeiro quando o Claude na Prática 2.0 abrir.",
+  },
+  B: {
+    h1: (<>A plataforma já aperta os botões. <span className="text-orange-400">O que o gestor de tráfego vende agora?</span></>),
+    sub: "Faça o diagnóstico de 2 minutos: veja quanto da sua rotina já pode rodar com IA e o que continua sendo seu. Depois, entre na lista VIP.",
+    box: "Veja seu diagnóstico e entre na lista VIP",
+    button: "VER MEU DIAGNÓSTICO E ENTRAR NA LISTA",
+    note: "Seu resultado aparece na hora. Quem entra na lista é avisado primeiro quando o Claude na Prática 2.0 abrir.",
+  },
+} as const;
 
 const modulos = [
   "Claude como analista de cada cliente",
@@ -12,6 +30,7 @@ const modulos = [
 ];
 
 export default function Hero() {
+  const c = COPY[useVariant()];
   return (
     <section className="relative pt-8 pb-8 sm:pt-12 sm:pb-12 md:pt-16 md:pb-16 px-4 sm:px-6 md:px-8 overflow-hidden" role="region" aria-label="Seção principal">
       <div className="absolute inset-0 -z-10">
@@ -28,22 +47,22 @@ export default function Hero() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-3 sm:mb-4 leading-tight" style={{ fontFamily: "'Poppins', sans-serif" }}>
-              Pare de trabalhar <span className="text-orange-400">10 horas</span> no que o Claude faz em 10 minutos
+              {c.h1}
             </h1>
 
             <p className="text-sm sm:text-base md:text-lg text-gray-300 mb-4 sm:mb-6 leading-relaxed">
-              Relatórios, diagnósticos e rotinas de tráfego no automático — sem saber programar, sem assinar mais uma ferramenta cara.
+              {c.sub}
             </p>
 
             <div id="lista-vip" className="flex flex-col gap-3 p-5 rounded-xl bg-gray-900/60 border border-orange-500/20">
               <p className="text-white font-bold text-sm sm:text-base flex items-center gap-2">
                 <Mail className="h-4 w-4 text-orange-400" />
-                Entre na lista VIP do Claude na Prática 2.0
+                {c.box}
               </p>
               <LeadForm
                 source="home-hero"
-                buttonLabel="QUERO SER AVISADO PRIMEIRO"
-                note="Sem spam. Apenas o aviso de abertura."
+                buttonLabel={c.button}
+                note={c.note}
                 compact
               />
             </div>

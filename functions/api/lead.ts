@@ -18,9 +18,15 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ ok: false, error: "invalid" }, 400);
   if (!env.LEAD_WEBHOOK_URL) return json({ ok: false, error: "not_configured" }, 500);
 
+  // Versão do teste A/B e resposta de qualificação vão junto da coluna "Observações" (via referrer).
+  const variant = ["A", "B"].includes(s(data.variant, 1)) ? s(data.variant, 1) : "";
+  const qualification = s(data.qualification, 80);
+  const extra = [variant && `versao: ${variant}`, qualification && `resposta: ${qualification}`].filter(Boolean).join(" | ");
+  const referrer = [s(data.referrer, 300), extra].filter(Boolean).join(" | ");
+
   const payload = {
     name, email, whatsapp,
-    source: s(data.source, 60), page: s(data.page, 300), referrer: s(data.referrer, 300),
+    source: s(data.source, 60), page: s(data.page, 300), referrer,
     utm_source: s(data.utm_source), utm_medium: s(data.utm_medium), utm_campaign: s(data.utm_campaign),
     utm_content: s(data.utm_content), utm_term: s(data.utm_term),
   };

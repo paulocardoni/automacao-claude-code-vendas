@@ -2,6 +2,8 @@ import { useState } from "react";
 import { CheckCircle, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { isValidEmail, submitLead } from "@/lib/lead";
+import { useVariant } from "@/lib/variant";
+import Diagnostico from "@/components/Diagnostico";
 
 type Props = {
   source: string;
@@ -11,6 +13,17 @@ type Props = {
   successText?: string;
   compact?: boolean;
 };
+
+const QUALIF = {
+  A: {
+    label: "Quantos clientes você atende hoje?",
+    options: ["Ainda nenhum", "1 a 3", "4 a 10", "Mais de 10"],
+  },
+  B: {
+    label: "Qual seu momento com IA hoje?",
+    options: ["Ainda não uso IA no trabalho", "Uso para textos e ideias", "Uso para relatórios e análises", "Quero montar rotinas completas"],
+  },
+} as const;
 
 const inputClass =
   "w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white text-sm placeholder-gray-500 focus:outline-none focus:border-orange-500";
@@ -27,6 +40,9 @@ export default function LeadForm({
   const [email, setEmail] = useState("");
   const [whatsapp, setWhatsapp] = useState("");
   const [website, setWebsite] = useState(""); // isca anti-robô
+  const [qualification, setQualification] = useState("");
+  const variant = useVariant();
+  const qualif = QUALIF[variant];
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [msg, setMsg] = useState("");
 
@@ -45,7 +61,7 @@ export default function LeadForm({
     setStatus("loading");
     setMsg("");
     try {
-      const result = await submitLead({ name, email, whatsapp, source, website });
+      const result = await submitLead({ name, email, whatsapp, source, website, variant, qualification });
       if (result.ok) {
         setStatus("success");
       } else {
@@ -60,10 +76,20 @@ export default function LeadForm({
 
   if (status === "success") {
     return (
-      <div className={`text-center ${compact ? "p-5" : "py-10"} rounded-xl bg-green-500/10 border border-green-500/30`}>
+      <div className={`text-center ${compact ? "p-5" : "py-8 px-4"} rounded-xl bg-green-500/10 border border-green-500/30`}>
         <CheckCircle className="h-12 w-12 text-green-400 mx-auto mb-3" />
         <p className="text-green-400 font-bold text-lg mb-1">{successTitle}</p>
         <p className="text-gray-400 text-sm max-w-sm mx-auto">{successText}</p>
+        {variant === "A" ? (
+          <a
+            href="/kit-relatorio"
+            className="inline-block mt-4 bg-orange-700 hover:bg-orange-800 text-white font-bold text-sm px-5 py-3 rounded-lg"
+          >
+            ABRIR O KIT: RELATÓRIO EM 10 MINUTOS
+          </a>
+        ) : (
+          <Diagnostico />
+        )}
       </div>
     );
   }
@@ -105,6 +131,19 @@ export default function LeadForm({
         onChange={(e) => setWhatsapp(e.target.value)}
         className={inputClass}
       />
+      <label className="sr-only" htmlFor={`qualif-${source}`}>{qualif.label}</label>
+      <select
+        id={`qualif-${source}`}
+        name="qualification"
+        value={qualification}
+        onChange={(e) => setQualification(e.target.value)}
+        className={inputClass}
+      >
+        <option value="">{qualif.label} (opcional)</option>
+        {qualif.options.map((o) => (
+          <option key={o} value={o}>{o}</option>
+        ))}
+      </select>
       {/* Campo isca: invisível para pessoas, robôs costumam preencher */}
       <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", height: 0, overflow: "hidden" }}>
         <label htmlFor={`website-${source}`}>Não preencha este campo</label>
