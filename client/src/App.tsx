@@ -1,15 +1,15 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import { lazy, Suspense } from "react";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
+const NotFound = lazy(() => import("@/pages/NotFound"));
 const BlogHome = lazy(() => import("./pages_blog/Home"));
 const BlogPost = lazy(() => import("./pages_blog/BlogPost"));
-import Privacidade from "./pages/Privacidade";
-import Termos from "./pages/Termos";
+const Privacidade = lazy(() => import("./pages/Privacidade"));
+const Termos = lazy(() => import("./pages/Termos"));
 
 
 function Router() {

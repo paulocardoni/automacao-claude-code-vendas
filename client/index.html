@@ -1,23 +1,30 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
-<!-- Meta Pixel -->
+<!-- Tracking adiado: Meta Pixel e GA4 carregam na 1ª interação ou 5 s após o load.
+         As funções fbq/gtag existem desde o início e enfileiram eventos (lead.ts continua funcionando). -->
     <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1638140860566340');
-    fbq('track', 'PageView');
-    fbq('track', 'ViewContent', {
-      content_name: 'Claude na Pratica 2.0 - Lista VIP',
-      content_category: 'Curso Online',
-      currency: 'BRL'
-    });
+    (function(w,d){
+      w.dataLayer=w.dataLayer||[];
+      w.gtag=function(){w.dataLayer.push(arguments);};
+      w.gtag('js',new Date());
+      w.gtag('config','G-0G18SMY3WY');
+      var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!w._fbq)w._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+      w.fbq('init','1638140860566340');
+      w.fbq('track','PageView');
+      w.fbq('track','ViewContent',{content_name:'Claude na Pratica 2.0 - Lista VIP',content_category:'Curso Online',currency:'BRL'});
+      var done=false;
+      function add(src,async){var t=d.createElement('script');t.async=true;t.src=src;d.head.appendChild(t);}
+      function load(){
+        if(done)return;done=true;
+        add('https://connect.facebook.net/en_US/fbevents.js');
+        add('https://www.googletagmanager.com/gtag/js?id=G-0G18SMY3WY');
+        ['scroll','click','touchstart','keydown','mousemove'].forEach(function(e){w.removeEventListener(e,load);});
+      }
+      ['scroll','click','touchstart','keydown','mousemove'].forEach(function(e){w.addEventListener(e,load,{passive:true,once:true});});
+      w.addEventListener('load',function(){setTimeout(load,5000);});
+    })(window,document);
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -66,14 +73,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 
-    <!-- Google Analytics GA4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0G18SMY3WY"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-0G18SMY3WY');
-    </script>
     <script>
       if (location.protocol !== "https:") location.protocol = "https:";
     </script>
