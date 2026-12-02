@@ -310,8 +310,8 @@ export default function BlogPost() {
             <div>
               <h4 className="font-bold mb-3 sm:mb-4 text-sm sm:text-base">Contato</h4>
               <p className="text-muted-foreground text-xs sm:text-sm">
-                <a href="mailto:contato@formacaoagentica.com.br" className="hover:text-accent transition-colors">
-                  contato@formacaoagentica.com.br
+                <a href="mailto:formacaoagentica@formacaoagentica.com.br" className="hover:text-accent transition-colors">
+                  formacaoagentica@formacaoagentica.com.br
                 </a>
               </p>
             </div>

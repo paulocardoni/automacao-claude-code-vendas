@@ -75,10 +75,10 @@ export default function FAQ() {
           <p className="text-white font-bold text-base sm:text-lg mb-1">Ficou alguma dúvida?</p>
           <p className="text-gray-400 text-sm mb-3">Fala com a gente por email.</p>
           <a
-            href="mailto:contato@formacaoagentica.com.br"
+            href="mailto:formacaoagentica@formacaoagentica.com.br"
             className="text-orange-400 hover:text-orange-300 font-semibold text-sm transition-colors"
           >
-            contato@formacaoagentica.com.br
+            formacaoagentica@formacaoagentica.com.br
           </a>
         </div>
       </div>
