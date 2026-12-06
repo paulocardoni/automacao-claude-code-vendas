@@ -5,18 +5,28 @@
   <!-- Páginas principais -->
   <url>
     <loc>https://formacaoagentica.com.br/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://formacaoagentica.com.br/blog</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- Posts do blog (51 posts) -->
+  <!-- Posts do blog (52 posts) -->
+  <url>
+    <loc>https://formacaoagentica.com.br/blog/diagnostico-conta-anuncios-claude</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://formacaoagentica.com.br/blog-images/post54-diagnostico-conta-claude.png</image:loc>
+      <image:title>Capa do artigo sobre diagnóstico de conta de anúncios com o Claude: prompt em 4 partes, 14 dias de dados e 3 ações</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://formacaoagentica.com.br/blog/posmortem-black-friday-com-ia-o-que-meta-e-google-mostraram</loc>
     <lastmod>2026-12-02</lastmod>

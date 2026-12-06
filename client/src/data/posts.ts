@@ -2432,6 +2432,67 @@ Um pós-mortem bem feito vale mais do que o relatório de resultados: ele diz o 
     tags: ["Black Friday", "pós-mortem", "análise de campanhas", "Meta Ads", "Google Ads", "Claude", "prompts", "relatório"],
     seoDescription: "Pós-mortem da Black Friday com IA: método, cuidados de leitura e modelo de prompt para analisar campanhas de Meta e Google sem conclusões apressadas.",
     seoKeywords: ["pós-mortem Black Friday", "análise Black Friday Meta Google", "prompt análise de campanhas", "Black Friday 2026 resultados campanhas", "relatório pós Black Friday IA"]
+  },
+  {
+    id: "54",
+    slug: "diagnostico-conta-anuncios-claude",
+    title: "Diagnóstico da conta de anúncios em 3 minutos com o Claude: o passo a passo",
+    excerpt: "Exporte 14 dias de dados, dê contexto e use um prompt em 4 partes para um diagnóstico inicial da conta de Meta Ads ou Google Ads em poucos minutos.",
+    tldr: "Com um relatório exportado e um prompt em quatro partes (contexto, tarefa, formato e regras), o Claude entrega um diagnóstico inicial da conta em poucos minutos. A decisão e a conferência dos números continuam com você.",
+    content: `## Por que diagnóstico em minutos?
+
+Quando você assume uma conta nova ou precisa explicar uma oscilação, o tempo gasto abrindo abas e montando planilha é o gargalo. A IA não substitui a análise, mas organiza o material para você decidir mais rápido.
+
+## Passo 1: exporte os dados certos
+
+Exporte o relatório de campanhas dos últimos 14 dias com gasto, impressões, cliques, conversões e custo por conversão. Se tiver, inclua os termos de pesquisa (Google Ads) ou os conjuntos de anúncios (Meta Ads).
+
+## Passo 2: dê contexto
+
+Diga quem é o cliente, o que conta como resultado (por exemplo, lead qualificado) e qual é a verba. Sem isso, a resposta vem genérica.
+
+## Passo 3: peça três coisas
+
+Peça onde está o desperdício, o que está funcionando e três ações para esta semana. Peça o resultado em tabela, para ler rápido.
+
+## Passo 4: defina as regras
+
+Escreva: "não invente número" e "diga qual dado está faltando". Isso reduz o risco de a IA completar lacunas com suposição.
+
+## Prompt de exemplo
+
+\`\`\`
+Contexto: cliente de esquadrias, meta de leads qualificados, últimos 14 dias, verba mensal de R$ 3 mil.
+Tarefa: identifique as 3 campanhas que mais gastam sem gerar lead qualificado e as 3 que mais entregam.
+Formato: tabela com campanha, gasto, leads e custo por lead, seguida de 3 ações em lista curta.
+Regras: não invente número; se faltar dado, diga qual falta.
+\`\`\`
+
+## Passo 5: confira antes de agir
+
+Abra o painel e confirme os números citados. O diagnóstico é uma hipótese organizada, não uma ordem. Só depois de conferir, aplique as ações.
+
+## Perguntas frequentes
+
+**Posso usar dados de qualquer cliente?** Use apenas dados que você tem autorização de analisar e evite dados pessoais de leads.
+
+**Funciona em Meta Ads e Google Ads?** Sim, o método vale para qualquer relatório exportado.
+
+**O diagnóstico substitui o gestor?** Não. Ele economiza tempo de preparação, e a leitura do negócio continua sendo sua.
+
+## Próximo passo
+
+Teste hoje numa conta e compare com o tempo que você gastaria montando a mesma análise à mão. Para receber o kit de prompts, entre na lista em [formacaoagentica.com.br](/#lista-vip).
+`,
+    imageUrl: "/blog-images/post54-diagnostico-conta-claude.png",
+    imageAlt: "Capa do artigo sobre diagnóstico de conta de anúncios com o Claude: prompt em 4 partes, 14 dias de dados e 3 ações",
+    category: "Tutorial",
+    author: "Paulo Cardoni",
+    date: "2026-12-06",
+    readTime: 5,
+    tags: ["diagnóstico de conta", "Claude", "tráfego pago", "prompt", "Meta Ads", "Google Ads", "relatório"],
+    seoDescription: "Aprenda a fazer um diagnóstico rápido de conta de anúncios com o Claude: o que exportar, como dar contexto e quais perguntas fazer.",
+    seoKeywords: ["diagnóstico de conta de anúncios", "prompt para analisar campanhas", "Claude para gestor de tráfego", "análise de campanha Meta Ads com IA", "diagnóstico Google Ads com IA"]
   }
 ];
 

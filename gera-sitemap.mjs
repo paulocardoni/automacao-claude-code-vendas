@@ -72,6 +72,7 @@ const IMAGE_MAP = {
   'skills-sobre-mcp-o-que-muda-conectar-meta-google-ads-sheets-claude': 'post51-skills-sobre-mcp.png',
   'mcp-tasks-elicitation-agentes-relatorio-em-segundo-plano-aprovacao': 'post52-mcp-tasks-elicitation.png',
   'posmortem-black-friday-com-ia-o-que-meta-e-google-mostraram': 'post53-posmortem-black-friday-ia.png',
+  'diagnostico-conta-anuncios-claude': 'post54-diagnostico-conta-claude.png',
 };
 
 function extractPosts(source) {
