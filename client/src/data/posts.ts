@@ -2493,7 +2493,62 @@ Teste hoje numa conta e compare com o tempo que você gastaria montando a mesma 
     tags: ["diagnóstico de conta", "Claude", "tráfego pago", "prompt", "Meta Ads", "Google Ads", "relatório"],
     seoDescription: "Aprenda a fazer um diagnóstico rápido de conta de anúncios com o Claude: o que exportar, como dar contexto e quais perguntas fazer.",
     seoKeywords: ["diagnóstico de conta de anúncios", "prompt para analisar campanhas", "Claude para gestor de tráfego", "análise de campanha Meta Ads com IA", "diagnóstico Google Ads com IA"]
+  },
+  {
+    id: "55",
+    slug: "auditoria-termos-pesquisa-google-ads-claude",
+    title: "Auditoria de termos de pesquisa no Google Ads com o Claude: passo a passo",
+    excerpt: "Com AI Max e match amplo, o relatório de termos de pesquisa mostra o que o Google realmente comprou. Veja como o Claude ajuda a separar o que negativar, manter e revisar.",
+    tldr: "Com a expansão de busca do AI Max e do match amplo, o relatório de termos de pesquisa é onde você vê o que o Google realmente comprou. O Claude ajuda a separar o que negativar, o que virar palavra-chave e o que revisar. A decisão e a conferência continuam com você.",
+    content: `## Por que auditar os termos agora?
+
+Nos últimos meses, o Google passou a decidir mais coisas por conta própria nas campanhas de pesquisa. Com o AI Max, por exemplo, ele pode escolher quais buscas disparam o anúncio e para qual página enviar o clique. O Google diz que quem ativa tem em média 14% mais conversões com CPA parecido, mas isso é média, não garantia. Uma agência brasileira que testou relatou expansão demais, com gasto em busca irrelevante. O ponto: a sua defesa está no relatório de termos de pesquisa.
+
+## Passo 1: exporte os termos
+
+No Google Ads, abra o relatório de termos de pesquisa dos últimos 30 dias, ordene por custo e exporte para planilha. Inclua custo, cliques, conversões e a palavra-chave correspondente.
+
+## Passo 2: dê contexto
+
+Diga o que é lead qualificado, quais cidades o cliente atende e o que ele não vende. Sem isso, a análise vem genérica.
+
+## Passo 3: peça três listas
+
+Peça: (1) termos para negativar, (2) termos bons para virar palavra-chave e (3) termos duvidosos para revisar. Peça o custo de cada termo e o motivo da classificação.
+
+## Passo 4: defina as regras
+
+Escreva: "não invente número" e "diga qual dado está faltando". Isso reduz o risco de a IA completar lacunas com suposição.
+
+## Prompt de exemplo
+
+Contexto: cliente de esquadrias, meta de lead qualificado, atende só a região X, não vende produto Y. Tarefa: analise os termos de pesquisa dos últimos 30 dias que estou colando abaixo. Formato: 3 listas (negativar, virar palavra-chave, revisar), cada termo com custo e motivo em uma linha. Regras: não invente número; se faltar dado, diga qual falta.
+
+## Passo 5: confira antes de negativar
+
+Um termo bom bloqueado custa lead. Revise a lista de negativos, prefira correspondência exata para não bloquear buscas boas e repita a análise a cada poucos dias enquanto a campanha estiver em teste.
+
+## Perguntas frequentes
+
+Funciona só no Google Ads? O método é o mesmo para qualquer relatório de termos ou posicionamentos exportado.
+
+Posso colar dados de qualquer cliente? Use só dados que você tem autorização de analisar e evite dados pessoais de leads.
+
+O Claude decide o que negativar? Não. Ele sugere. Quem decide, com o contexto do negócio, é você.
+
+Para fechar: faça a auditoria hoje em uma conta e compare o tempo com o de montar a mesma análise na mão. Para receber os próximos prompts, entre na lista em formacaoagentica.com.br.
+`,
+    imageUrl: "/blog-images/post55-auditoria-termos-claude.png",
+    imageAlt: "Capa do artigo sobre auditoria de termos de pesquisa no Google Ads com o Claude: três listas para negativar, manter e revisar",
+    category: "Tutorial",
+    author: "Paulo Cardoni",
+    date: "2026-12-11",
+    readTime: 5,
+    tags: ["termos de pesquisa", "Google Ads", "AI Max", "Claude", "tráfego pago", "prompt", "negativação"],
+    seoDescription: "Aprenda a auditar o relatório de termos de pesquisa do Google Ads com o Claude: o que exportar, como dar contexto e como decidir o que negativar.",
+    seoKeywords: ["auditoria de termos de pesquisa", "termos de pesquisa Google Ads", "palavras-chave negativas Claude", "AI Max Google Ads", "Claude para gestor de tráfego"]
   }
+
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

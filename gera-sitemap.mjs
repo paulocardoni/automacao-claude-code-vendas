@@ -73,6 +73,7 @@ const IMAGE_MAP = {
   'mcp-tasks-elicitation-agentes-relatorio-em-segundo-plano-aprovacao': 'post52-mcp-tasks-elicitation.png',
   'posmortem-black-friday-com-ia-o-que-meta-e-google-mostraram': 'post53-posmortem-black-friday-ia.png',
   'diagnostico-conta-anuncios-claude': 'post54-diagnostico-conta-claude.png',
+  'auditoria-termos-pesquisa-google-ads-claude': 'post55-auditoria-termos-claude.png',
 };
 
 function extractPosts(source) {
